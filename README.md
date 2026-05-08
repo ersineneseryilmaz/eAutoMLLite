@@ -1,2 +1,2 @@
-# eAutoML_Lite
+# eAutoMLLite
 Disease Detection with AutoML
