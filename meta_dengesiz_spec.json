@@ -1,0 +1,76 @@
+{
+  "sepsis_a": {
+    "file": "meta_ham\\sepsis_a.csv",
+    "target": "sepsis",
+    "family": "physionet2019_a",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "PhysioNet challenge-2019 set A",
+    "notes": "Yoğun bakımda sepsis gelişimi (training_setA, ilk 6 saat). Çıkarılan sütunlar: yok"
+  },
+  "sepsis_b": {
+    "file": "meta_ham\\sepsis_b.csv",
+    "target": "sepsis",
+    "family": "physionet2019_b",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "PhysioNet challenge-2019 set B",
+    "notes": "Yoğun bakımda sepsis gelişimi (training_setB, ilk 6 saat). Çıkarılan sütunlar: yok"
+  },
+  "nhanes_diyabet": {
+    "file": "meta_ham\\nhanes_diyabet.csv",
+    "target": "diyabet",
+    "family": "nhanes",
+    "role": "birincil",
+    "drop_columns": [
+      "DIQ010",
+      "LBXGH",
+      "SEQN"
+    ],
+    "source": "NHANES 2017–Mart 2020 (CDC/NCHS)",
+    "notes": "NHANES 2017–2020 erişkinlerde diyabet. Çıkarılan sütunlar: DIQ010, LBXGH, SEQN"
+  },
+  "cin_diyabet": {
+    "file": "meta_ham\\cin_diyabet.csv",
+    "target": "censor of diabetes at followup(1, Yes; 0, No)",
+    "family": "rich_healthcare_china",
+    "role": "birincil",
+    "drop_columns": [
+      "Diabetes diagnosed during followup（1,Yes）",
+      "FPG of final visit(mmol/L)",
+      "id",
+      "year of followup"
+    ],
+    "source": "Dryad doi:10.5061/dryad.ft8750v",
+    "notes": "Çin sağlık taraması kohortunda izlemde diyabet. Çıkarılan sütunlar: Diabetes diagnosed during followup（1,Yes）, FPG of final visit(mmol/L), id, year of followup"
+  },
+  "hcpa_postop": {
+    "file": "meta_ham\\hcpa_postop.csv",
+    "target": "mortality_30_days",
+    "family": "hcpa_postop",
+    "role": "birincil",
+    "drop_columns": [
+      "xgboost_preds"
+    ],
+    "source": "Zenodo 19091303",
+    "notes": "Cerrahi hastalarında hastane içi 30 günlük ölüm (Porto Alegre). Çıkarılan sütunlar: xgboost_preds"
+  },
+  "sparcs_ny": {
+    "file": "meta_ham\\sparcs_ny.csv",
+    "target": "olum",
+    "family": "sparcs_ny",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "New York SPARCS 2019",
+    "notes": "New York yatışlarında hastanede ölüm (SPARCS 2019). Çıkarılan sütunlar: yok"
+  },
+  "sivep_srag": {
+    "file": "meta_ham\\sivep_srag.csv",
+    "target": "olum",
+    "family": "sivep_brazil",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "OpenDataSUS SIVEP-Gripe 2023",
+    "notes": "Brezilya'da hastaneye yatırılan SRAG olgularında ölüm (2023). Çıkarılan sütunlar: yok"
+  }
+}

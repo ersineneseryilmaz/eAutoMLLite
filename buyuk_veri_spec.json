@@ -1,0 +1,117 @@
+{
+  "diabetes130": {
+    "file": "buyuk_ham\\diabetes130.csv",
+    "target": "readmit_30",
+    "family": "diabetes130_us",
+    "role": "birincil",
+    "drop_columns": [
+      "encounter_id",
+      "patient_nbr",
+      "readmitted"
+    ],
+    "source": "UCI 296",
+    "notes": "Diyabetli hastalarda 30 gün içinde yeniden yatış. Çıkarılan sütunlar: encounter_id, patient_nbr, readmitted"
+  },
+  "cdc_diabetes": {
+    "file": "buyuk_ham\\cdc_diabetes.csv",
+    "target": "Diabetes_binary",
+    "family": "brfss_2014",
+    "role": "birincil",
+    "drop_columns": [
+      "ID"
+    ],
+    "source": "UCI 891",
+    "notes": "BRFSS 2014 anketiyle diyabet/prediyabet. Çıkarılan sütunlar: ID"
+  },
+  "support2": {
+    "file": "buyuk_ham\\support2.csv",
+    "target": "hospdead",
+    "family": "support",
+    "role": "birincil",
+    "drop_columns": [
+      "charges",
+      "d.time",
+      "death",
+      "dnr",
+      "dnrday",
+      "id",
+      "prg2m",
+      "prg6m",
+      "sfdm2",
+      "slos",
+      "surv2m",
+      "surv6m",
+      "totcst",
+      "totmcst"
+    ],
+    "source": "UCI 880",
+    "notes": "Ciddi hastalıkla yatan erişkinlerde hastane içi ölüm. Çıkarılan sütunlar: charges, d.time, death, dnr, dnrday, id, prg2m, prg6m, sfdm2, slos, surv2m, surv6m, totcst, totmcst"
+  },
+  "physionet2012": {
+    "file": "buyuk_ham\\physionet2012.csv",
+    "target": "In-hospital_death",
+    "family": "mimic2_physionet2012",
+    "role": "birincil",
+    "drop_columns": [
+      "Length_of_stay",
+      "RecordID",
+      "SAPS-I",
+      "SOFA",
+      "Survival"
+    ],
+    "source": "PhysioNet challenge-2012 1.0.0",
+    "notes": "Yoğun bakım hastalarında hastane içi ölüm (ilk 48 saat). Çıkarılan sütunlar: Length_of_stay, RecordID, SAPS-I, SOFA, Survival"
+  },
+  "covid_mexico": {
+    "file": "buyuk_ham\\covid_mexico.csv",
+    "target": "death",
+    "family": "mexico_covid",
+    "role": "birincil",
+    "drop_columns": [
+      "DATE_DIED",
+      "ICU",
+      "INTUBED"
+    ],
+    "source": "Kaggle meirnizri/covid19-dataset",
+    "notes": "Meksika COVID-19 kayıtlarında ölüm. Çıkarılan sütunlar: DATE_DIED, ICU, INTUBED"
+  },
+  "einstein_covid": {
+    "file": "buyuk_ham\\einstein_covid.csv",
+    "target": "SARS-Cov-2 exam result",
+    "family": "einstein_covid",
+    "role": "birincil",
+    "drop_columns": [
+      "Patient ID",
+      "Patient addmited to intensive care unit (1=yes, 0=no)",
+      "Patient addmited to regular ward (1=yes, 0=no)",
+      "Patient addmited to semi-intensive unit (1=yes, 0=no)"
+    ],
+    "source": "Kaggle einsteindata4u/covid19",
+    "notes": "Acil serviste SARS-CoV-2 pozitifliği (Einstein). Çıkarılan sütunlar: Patient ID, Patient addmited to intensive care unit (1=yes, 0=no), Patient addmited to regular ward (1=yes, 0=no), Patient addmited to semi-intensive unit (1=yes, 0=no)"
+  },
+  "wids2020": {
+    "file": "buyuk_ham\\wids2020.csv",
+    "target": "hospital_death",
+    "family": "gossis_wids2020",
+    "role": "birincil",
+    "drop_columns": [
+      "apache_4a_hospital_death_prob",
+      "apache_4a_icu_death_prob",
+      "encounter_id",
+      "hospital_id",
+      "icu_id",
+      "patient_id"
+    ],
+    "source": "PhysioNet widsdatathon2020 1.0.0",
+    "notes": "Yoğun bakım hastalarında hastane içi ölüm (GOSSIS). Çıkarılan sütunlar: apache_4a_hospital_death_prob, apache_4a_icu_death_prob, encounter_id, hospital_id, icu_id, patient_id"
+  },
+  "sepsis_survival": {
+    "file": "buyuk_ham\\sepsis_survival.csv",
+    "target": "hospital_outcome_1alive_0dead",
+    "family": "norway_sepsis",
+    "role": "yedek-2",
+    "drop_columns": [],
+    "source": "UCI 827",
+    "notes": "Sepsis yatışlarında hastane çıkışı sağkalım. Çıkarılan sütunlar: yok"
+  }
+}

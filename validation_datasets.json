@@ -1,0 +1,184 @@
+{
+  "cervical_cancer": {
+    "file": "dogrulama_ham\\cervical_cancer.csv",
+    "target": "Biopsy",
+    "family": "cervical_cancer",
+    "drop_columns": [
+      "Citology",
+      "Hinselmann",
+      "Schiller"
+    ],
+    "source": "UCI Machine Learning Repository, id 383: https://archive.ics.uci.edu/dataset/383/cervical+cancer+risk+factors",
+    "citation": "Cervical Cancer (Risk Factors)",
+    "notes": "Rahim ağzı kanseri risk faktörleri; hedef biyopsi sonucu. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): Citology, Hinselmann, Schiller"
+  },
+  "thoracic_surgery": {
+    "file": "dogrulama_ham\\thoracic_surgery.csv",
+    "target": "Risk1Yr",
+    "family": "thoracic_surgery",
+    "drop_columns": [],
+    "source": "UCI Machine Learning Repository, id 277: https://archive.ics.uci.edu/dataset/277/thoracic+surgery+data",
+    "citation": "Thoracic Surgery Data",
+    "notes": "Akciğer kanseri cerrahisi sonrası 1 yıllık sağkalım. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): yok"
+  },
+  "haberman": {
+    "file": "dogrulama_ham\\haberman.csv",
+    "target": "survival_status",
+    "family": "haberman",
+    "drop_columns": [],
+    "source": "UCI Machine Learning Repository, id 43: https://archive.ics.uci.edu/dataset/43/haberman+s+survival",
+    "citation": "Haberman's Survival",
+    "notes": "Meme kanseri cerrahisi sonrası 5 yıllık sağkalım. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): yok"
+  },
+  "vertebral_column": {
+    "file": "dogrulama_ham\\vertebral_column.csv",
+    "target": "class",
+    "family": "vertebral_column",
+    "drop_columns": [],
+    "source": "UCI Machine Learning Repository, id 212: https://archive.ics.uci.edu/dataset/212/vertebral+column",
+    "citation": "Vertebral Column",
+    "notes": "Ortopedik hasta sınıflaması (3 sınıf). Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): yok"
+  },
+  "maternal_health": {
+    "file": "dogrulama_ham\\maternal_health.csv",
+    "target": "RiskLevel",
+    "family": "maternal_health",
+    "drop_columns": [],
+    "source": "UCI Machine Learning Repository, id 863: https://archive.ics.uci.edu/dataset/863/maternal+health+risk",
+    "citation": "Maternal Health Risk",
+    "notes": "Gebelikte maternal sağlık riski (3 sınıf). Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): yok"
+  },
+  "early_diabetes": {
+    "file": "dogrulama_ham\\early_diabetes.csv",
+    "target": "class",
+    "family": "early_diabetes",
+    "drop_columns": [],
+    "source": "UCI Machine Learning Repository, id 529: https://archive.ics.uci.edu/dataset/529/early+stage+diabetes+risk+prediction+dataset",
+    "citation": "Early Stage Diabetes Risk Prediction",
+    "notes": "Erken evre diyabet riski anketi (Pima'dan farklı kaynak). Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): yok"
+  },
+  "glioma_grading": {
+    "file": "dogrulama_ham\\glioma_grading.csv",
+    "target": "Grade",
+    "family": "glioma_grading",
+    "drop_columns": [
+      "Case_ID"
+    ],
+    "source": "UCI Machine Learning Repository, id 759: https://archive.ics.uci.edu/dataset/759/glioma+grading+clinical+and+mutation+features+dataset",
+    "citation": "Glioma Grading Clinical and Mutation Features",
+    "notes": "Glioma derecelendirme (LGG/GBM), klinik ve mutasyon. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): Case_ID"
+  },
+  "appendicitis": {
+    "file": "dogrulama_ham\\appendicitis.csv",
+    "target": "Diagnosis",
+    "family": "appendicitis",
+    "drop_columns": [
+      "Diagnosis_Presumptive",
+      "Length_of_Stay",
+      "Management",
+      "Severity",
+      "US_Number"
+    ],
+    "source": "UCI Machine Learning Repository, id 938: https://archive.ics.uci.edu/dataset/938/regensburg+pediatric+appendicitis",
+    "citation": "Regensburg Pediatric Appendicitis",
+    "notes": "Çocuk apandisiti tanısı. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): Diagnosis_Presumptive, Length_of_Stay, Management, Severity, US_Number"
+  },
+  "aids_actg175": {
+    "file": "dogrulama_ham\\aids_actg175.csv",
+    "target": "cid",
+    "family": "aids_actg175",
+    "drop_columns": [
+      "cd420",
+      "cd820",
+      "pidnum",
+      "time"
+    ],
+    "source": "UCI Machine Learning Repository, id 890: https://archive.ics.uci.edu/dataset/890/aids+clinical+trials+group+study+175",
+    "citation": "AIDS Clinical Trials Group Study 175",
+    "notes": "AIDS klinik çalışması: olay (cid); takip süresi çıkarılır. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): cd420, cd820, pidnum, time"
+  },
+  "cirrhosis": {
+    "file": "dogrulama_ham\\cirrhosis.csv",
+    "target": "Status",
+    "family": "cirrhosis",
+    "drop_columns": [
+      "ID",
+      "N_Days"
+    ],
+    "source": "UCI Machine Learning Repository, id 878: https://archive.ics.uci.edu/dataset/878/cirrhosis+patient+survival+prediction+dataset-1",
+    "citation": "Cirrhosis Patient Survival Prediction",
+    "notes": "Siroz hastalarında sağkalım durumu; takip süresi çıkarılır. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): ID, N_Days"
+  },
+  "breast_coimbra": {
+    "file": "dogrulama_ham\\breast_coimbra.csv",
+    "target": "Classification",
+    "family": "breast_coimbra",
+    "drop_columns": [],
+    "source": "UCI Machine Learning Repository, id 451: https://archive.ics.uci.edu/dataset/451/breast+cancer+coimbra",
+    "citation": "Breast Cancer Coimbra",
+    "notes": "Kan analizleriyle meme kanseri (Coimbra; WDBC'den farklı). Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): yok"
+  },
+  "retinopathy": {
+    "file": "dogrulama_ham\\retinopathy.csv",
+    "target": "Class",
+    "family": "retinopathy",
+    "drop_columns": [],
+    "source": "UCI Machine Learning Repository, id 329: https://archive.ics.uci.edu/dataset/329/diabetic+retinopathy+debrecen",
+    "citation": "Diabetic Retinopathy Debrecen",
+    "notes": "Diyabetik retinopati (Debrecen), görüntü öznitelikleri. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): yok"
+  },
+  "hcv_egypt": {
+    "file": "dogrulama_ham\\hcv_egypt.csv",
+    "target": "Baselinehistological staging",
+    "family": "hcv_egypt",
+    "drop_columns": [
+      "Baseline histological Grading",
+      "RNA 12",
+      "RNA EF",
+      "RNA EOT"
+    ],
+    "source": "UCI Machine Learning Repository, id 503: https://archive.ics.uci.edu/dataset/503/hepatitis+c+virus+hcv+for+egyptian+patients",
+    "citation": "Hepatitis C Virus (HCV) for Egyptian patients",
+    "notes": "Mısırlı HCV hastalarında histolojik evre; tedavi sonrası RNA ölçümleri çıkarılır. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): Baseline histological Grading, RNA 12, RNA EF, RNA EOT"
+  },
+  "bone_marrow": {
+    "file": "dogrulama_ham\\bone_marrow.csv",
+    "target": "survival_status",
+    "family": "bone_marrow",
+    "drop_columns": [
+      "ANCrecovery",
+      "IIIV",
+      "PLTrecovery",
+      "Relapse",
+      "aGvHDIIIIV",
+      "extcGvHD",
+      "survival_time",
+      "time_to_aGvHD_III_IV"
+    ],
+    "source": "UCI Machine Learning Repository, id 565: https://archive.ics.uci.edu/dataset/565/bone+marrow+transplant+children",
+    "citation": "Bone marrow transplant: children",
+    "notes": "Çocuk kemik iliği nakli sonrası sağkalım. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): ANCrecovery, IIIV, PLTrecovery, Relapse, aGvHDIIIIV, extcGvHD, survival_time, time_to_aGvHD_III_IV"
+  },
+  "mi_complications": {
+    "file": "dogrulama_ham\\mi_complications.csv",
+    "target": "ZSN",
+    "family": "mi_complications",
+    "drop_columns": [
+      "A_V_BLOK",
+      "DRESSLER",
+      "FIBR_JELUD",
+      "FIBR_PREDS",
+      "ID",
+      "JELUD_TAH",
+      "LET_IS",
+      "OTEK_LANC",
+      "PREDS_TAH",
+      "P_IM_STEN",
+      "RAZRIV",
+      "REC_IM"
+    ],
+    "source": "UCI Machine Learning Repository, id 579: https://archive.ics.uci.edu/dataset/579/myocardial+infarction+complications",
+    "citation": "Myocardial infarction complications",
+    "notes": "Miyokard enfarktüsü komplikasyonları; hedef kronik kalp yetmezliği. Çıkarılan sütunlar (diğer hedefler, sızıntı, kimlik): A_V_BLOK, DRESSLER, FIBR_JELUD, FIBR_PREDS, ID, JELUD_TAH, LET_IS, OTEK_LANC, PREDS_TAH, P_IM_STEN, RAZRIV, REC_IM"
+  }
+}

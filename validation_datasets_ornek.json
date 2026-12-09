@@ -1,0 +1,11 @@
+{
+  "ornek_veri_kumesi": {
+    "file": "ham_veri/ornek.csv",
+    "target": "hedef_sutun",
+    "family": "ornek_aile",
+    "drop_columns": ["id", "tedavi_sonrasi_bilgi"],
+    "source": "UCI / Kaggle / ... (URL)",
+    "citation": "Yazar, A. (Yıl). Başlık [Data set]. Yayıncı. URL",
+    "notes": "Sızıntı denetimi: hangi sütunlar neden çıkarıldı"
+  }
+}

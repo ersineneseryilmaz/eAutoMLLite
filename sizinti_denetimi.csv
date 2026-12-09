@@ -1,0 +1,16 @@
+dataset,columns,top3,durum
+cervical_cancer,32,Age (0.50); Number of sexual partners (0.50); First sexual intercourse (0.50),Temiz
+thoracic_surgery,16,DGN (0.50); PRE4 (0.50); PRE6 (0.50),Temiz
+haberman,3,positive_auxillary_nodes (0.53); age (0.50); operation_year (0.49),Temiz
+vertebral_column,6,degree_spondylolisthesis (0.63); pelvic_incidence (0.51); lumbar_lordosis_angle (0.50),Temiz
+maternal_health,6,BS (0.53); SystolicBP (0.46); BodyTemp (0.42),Temiz
+early_diabetes,16,polyuria (0.84); polydipsia (0.82); age (0.51),Temiz
+glioma_grading,23,IDH1 (0.86); Age_at_diagnosis (0.73); PTEN (0.64),Temiz
+appendicitis,52,Appendix_on_US (0.71); Appendix_Diameter (0.70); WBC_Count (0.70),Temiz
+aids_actg175,20,cd40 (0.52); cd80 (0.50); trt (0.50),Temiz
+cirrhosis,17,Bilirubin (0.49); Prothrombin (0.47); Stage (0.44),Temiz
+breast_coimbra,9,Glucose (0.70); Resistin (0.63); HOMA (0.62),Temiz
+retinopathy,19,exudate7 (0.60); exudate8 (0.60); ma1 (0.60),Temiz
+hcv_egypt,24,BMI (0.27); Gender (0.26); Epigastric pain  (0.26),Temiz
+bone_marrow,28,CD34kgx10d6 (0.61); Recipientage (0.58); Recipientage10 (0.58),Temiz
+mi_complications,111,ZSN_A (0.62); NOT_NA_1_n (0.51); NA_R_2_n (0.50),Temiz

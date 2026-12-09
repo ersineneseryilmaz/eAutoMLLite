@@ -1,0 +1,56 @@
+{
+  "nhamcs_acil": {
+    "file": "dengesizlik_ham\\nhamcs_acil.csv",
+    "target": "yatis",
+    "family": "nhamcs",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "NHAMCS 2022 ED (CDC/NCHS)",
+    "notes": "ABD acil servis ziyaretlerinde hastaneye yatış (NHAMCS 2022). Çıkarılan sütunlar: yok"
+  },
+  "dogum_erken": {
+    "file": "dengesizlik_ham\\dogum_erken.csv",
+    "target": "erken_dogum",
+    "family": "nvss_natality",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "NVSS Natality 2023 (CDC/NCHS)",
+    "notes": "ABD doğum kayıtlarında erken doğum (NVSS 2023). Çıkarılan sütunlar: yok"
+  },
+  "nhis_kah": {
+    "file": "dengesizlik_ham\\nhis_kah.csv",
+    "target": "kah",
+    "family": "nhis",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "NHIS 2023 Sample Adult (CDC/NCHS)",
+    "notes": "ABD erişkinlerinde koroner arter hastalığı (NHIS 2023). Çıkarılan sütunlar: yok"
+  },
+  "nsduh_depresyon": {
+    "file": "dengesizlik_ham\\nsduh_depresyon.csv",
+    "target": "depresyon",
+    "family": "nsduh",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "NSDUH 2023 PUF (SAMHSA)",
+    "notes": "ABD erişkinlerinde son bir yılda majör depresif dönem (NSDUH 2023). Çıkarılan sütunlar: yok"
+  },
+  "meps_yatis": {
+    "file": "dengesizlik_ham\\meps_yatis.csv",
+    "target": "yatis",
+    "family": "meps",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "MEPS 2022 FYC HC-243 (AHRQ)",
+    "notes": "ABD erişkinlerinde yıl içinde hastane yatışı (MEPS 2022). Çıkarılan sütunlar: yok"
+  },
+  "vitaldb_yb": {
+    "file": "dengesizlik_ham\\vitaldb_yb.csv",
+    "target": "yogun_bakim",
+    "family": "snuh_vitaldb",
+    "role": "birincil",
+    "drop_columns": [],
+    "source": "VitalDB (Seoul National University Hospital)",
+    "notes": "Cerrahi hastalarında ameliyat sonrası yoğun bakım (VitalDB). Çıkarılan sütunlar: yok"
+  }
+}

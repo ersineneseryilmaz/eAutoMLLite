@@ -1,0 +1,142 @@
+{
+  "kalp_kaynaklar": {
+    "Macaristan": {
+      "file": "sinirsel_ham\\kaynak_macaristan.csv",
+      "features": [
+        "age",
+        "sex",
+        "chest pain type",
+        "resting bp s",
+        "cholesterol",
+        "fasting blood sugar",
+        "resting ecg",
+        "max heart rate",
+        "exercise angina",
+        "oldpeak",
+        "ST slope"
+      ]
+    },
+    "İsviçre": {
+      "file": "sinirsel_ham\\kaynak_isvire.csv",
+      "features": [
+        "age",
+        "sex",
+        "chest pain type",
+        "resting bp s",
+        "cholesterol",
+        "fasting blood sugar",
+        "resting ecg",
+        "max heart rate",
+        "exercise angina",
+        "oldpeak",
+        "ST slope"
+      ]
+    },
+    "VA": {
+      "file": "sinirsel_ham\\kaynak_va.csv",
+      "features": [
+        "age",
+        "sex",
+        "chest pain type",
+        "resting bp s",
+        "cholesterol",
+        "fasting blood sugar",
+        "resting ecg",
+        "max heart rate",
+        "exercise angina",
+        "oldpeak",
+        "ST slope"
+      ]
+    },
+    "Cleveland": {
+      "file": "sinirsel_ham\\kaynak_cleveland.csv",
+      "features": [
+        "age",
+        "sex",
+        "chest pain type",
+        "resting bp s",
+        "cholesterol",
+        "fasting blood sugar",
+        "resting ecg",
+        "max heart rate",
+        "exercise angina",
+        "oldpeak",
+        "ST slope"
+      ]
+    }
+  },
+  "kalp_hedefler": {
+    "hindistan": {
+      "file": "sinirsel_ham\\hedef_hindistan.csv",
+      "features": [
+        "age",
+        "sex",
+        "chest pain type",
+        "resting bp s",
+        "cholesterol",
+        "fasting blood sugar",
+        "resting ecg",
+        "max heart rate",
+        "exercise angina",
+        "oldpeak",
+        "ST slope"
+      ],
+      "notes": []
+    },
+    "zalizadeh": {
+      "file": "sinirsel_ham\\hedef_zalizadeh.csv",
+      "features": [
+        "age",
+        "sex",
+        "chest pain type",
+        "resting bp s",
+        "fasting blood sugar",
+        "resting ecg",
+        "exercise angina"
+      ],
+      "notes": []
+    }
+  },
+  "wids": {
+    "file": "sinirsel_ham\\wids_hastaneler.csv",
+    "features": [
+      "age",
+      "bmi",
+      "gender",
+      "elective_surgery",
+      "apache_post_operative",
+      "ventilated_apache",
+      "intubated_apache",
+      "arf_apache",
+      "gcs_eyes_apache",
+      "gcs_motor_apache",
+      "gcs_verbal_apache",
+      "heart_rate_apache",
+      "map_apache",
+      "resprate_apache",
+      "temp_apache",
+      "bun_apache",
+      "creatinine_apache",
+      "glucose_apache",
+      "sodium_apache",
+      "wbc_apache",
+      "hematocrit_apache",
+      "d1_spo2_min",
+      "d1_sysbp_min",
+      "d1_heartrate_max",
+      "d1_lactate_max",
+      "d1_platelets_min",
+      "d1_potassium_max",
+      "d1_hco3_min",
+      "aids",
+      "cirrhosis",
+      "diabetes_mellitus",
+      "hepatic_failure",
+      "immunosuppression",
+      "leukemia",
+      "lymphoma",
+      "solid_tumor_with_metastasis"
+    ],
+    "missing_features": []
+  }
+}

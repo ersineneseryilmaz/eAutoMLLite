@@ -1,0 +1,23 @@
+# Bu sürümlerle test edildi. Yükseltmeden ya da kod değişikliğinden sonra testleri çalıştırın (python -m pytest -q tests).
+gradio==6.31.0
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+joblib==1.5.3
+SQLAlchemy==2.1.6
+plotly==7.1.0
+psutil==7.2.2
+
+# Opsiyonel — kurulu değilse ilgili seçenekler arayüzde gizlenir
+optuna==5.0.0
+shap==0.54.1
+lime==0.2.0.1
+xgboost==3.4.1
+lightgbm==4.7.0
+# catboost        # bu ortamda test edilmedi
+# tensorflow      # yalnızca deneysel CNN için (EAUTOML_EXPERIMENTAL=1)
+psycopg[binary]>=3.2   # DATABASE_URL ile PostgreSQL/Supabase için
+
+# Geliştirme
+pytest==9.2.0
