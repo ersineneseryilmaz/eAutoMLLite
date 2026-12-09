@@ -1,0 +1,7 @@
+dataset,role,rows_used,unique_rows,minority,minority_share,max_overlap,uygun,sorunlar,analize_girer
+nhamcs_acil,birincil,15982,15982,2121,0.1327,0%,Evet,,Evet
+dogum_erken,birincil,30000,215616,3112,0.1037,0%,Evet,,Evet
+nhis_kah,birincil,29410,29410,1833,0.0623,0% sivep_srag,Evet,,Evet
+nsduh_depresyon,birincil,30000,40520,3672,0.1224,0%,Evet,,Evet
+meps_yatis,birincil,17222,17222,1308,0.0759,0% sivep_srag,Evet,,Evet
+vitaldb_yb,birincil,6388,6388,1204,0.1885,0%,Evet,,Evet

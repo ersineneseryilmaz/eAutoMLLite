@@ -1,0 +1,61 @@
+{
+  "datasets": {
+    "nhamcs_acil": {
+      "target": "yatis",
+      "family": "nhamcs",
+      "grouped": false,
+      "role": "birincil",
+      "source": "NHAMCS 2022 ED (CDC/NCHS)",
+      "unique_rows": 15982
+    },
+    "dogum_erken": {
+      "target": "erken_dogum",
+      "family": "nvss_natality",
+      "grouped": false,
+      "role": "birincil",
+      "source": "NVSS Natality 2023 (CDC/NCHS)",
+      "unique_rows": 215616
+    },
+    "nhis_kah": {
+      "target": "kah",
+      "family": "nhis",
+      "grouped": false,
+      "role": "birincil",
+      "source": "NHIS 2023 Sample Adult (CDC/NCHS)",
+      "unique_rows": 29410
+    },
+    "nsduh_depresyon": {
+      "target": "depresyon",
+      "family": "nsduh",
+      "grouped": false,
+      "role": "birincil",
+      "source": "NSDUH 2023 PUF (SAMHSA)",
+      "unique_rows": 40520
+    },
+    "meps_yatis": {
+      "target": "yatis",
+      "family": "meps",
+      "grouped": false,
+      "role": "birincil",
+      "source": "MEPS 2022 FYC HC-243 (AHRQ)",
+      "unique_rows": 17222
+    },
+    "vitaldb_yb": {
+      "target": "yogun_bakim",
+      "family": "snuh_vitaldb",
+      "grouped": false,
+      "role": "birincil",
+      "source": "VitalDB (Seoul National University Hospital)",
+      "unique_rows": 6388
+    }
+  },
+  "role": "large_validation_targets",
+  "analysis_set": [
+    "nhamcs_acil",
+    "dogum_erken",
+    "nhis_kah",
+    "nsduh_depresyon",
+    "meps_yatis",
+    "vitaldb_yb"
+  ]
+}

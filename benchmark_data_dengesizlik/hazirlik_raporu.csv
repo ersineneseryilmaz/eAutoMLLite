@@ -1,0 +1,7 @@
+dataset,role,raw_rows,unique_rows,duplicates_removed,rows_used,capped,columns,dropped_columns,notes
+nhamcs_acil,birincil,15986,15982,4,15982,False,49,,ABD acil servis ziyaretlerinde hastaneye yatış (NHAMCS 2022). Çıkarılan sütunlar: yok
+dogum_erken,birincil,215763,215616,147,30000,True,37,,ABD doğum kayıtlarında erken doğum (NVSS 2023). Çıkarılan sütunlar: yok
+nhis_kah,birincil,29430,29410,20,29410,False,24,,ABD erişkinlerinde koroner arter hastalığı (NHIS 2023). Çıkarılan sütunlar: yok
+nsduh_depresyon,birincil,43698,40520,3178,30000,True,30,,ABD erişkinlerinde son bir yılda majör depresif dönem (NSDUH 2023). Çıkarılan sütunlar: yok
+meps_yatis,birincil,17387,17222,165,17222,False,28,,ABD erişkinlerinde yıl içinde hastane yatışı (MEPS 2022). Çıkarılan sütunlar: yok
+vitaldb_yb,birincil,6388,6388,0,6388,False,53,,Cerrahi hastalarında ameliyat sonrası yoğun bakım (VitalDB). Çıkarılan sütunlar: yok

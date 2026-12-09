@@ -1,0 +1,174 @@
+{
+  "created_utc": "2026-11-26T17:41:07+00:00",
+  "hypotheses": {
+    "H43": [
+      "birincil",
+      "Eşik seçimi tam taramanın macro F1'ini artırır: eşikli tam tarama (12) − bugünkü tam tarama (12) > 0 (tek yönlü Wilcoxon ve ortalama farkın tek yönlü %95 bootstrap alt sınırı > 0)."
+    ],
+    "H44": [
+      "birincil",
+      "Eşikli el ile portföy %25 (LR, RF, ET, GB), bugünkü tam taramadan (12, %100) yüksek macro F1 verir (aynı üstünlük ölçütü)."
+    ],
+    "H45": [
+      "birincil",
+      "Eşik seçimi weighted F1'i düşürmez: eşikli tam tarama, bugünkü tam taramadan weighted F1'de δ = 0.01 sınırında aşağı kalmaz (tek yönlü %95 bootstrap üst sınırı ≤ δ ve tek yönlü Wilcoxon, kayıp − δ < 0)."
+    ],
+    "H46": [
+      "ikincil",
+      "Eşikli el ile portföy %25, eşikli tam taramadan macro F1'de δ = 0.01 sınırında aşağı kalmaz."
+    ],
+    "H47": [
+      "ikincil",
+      "Eşikli el ile portföy %100, eşikli tam taramadan macro F1'de δ = 0.01 sınırında aşağı kalmaz."
+    ],
+    "H48": [
+      "ikincil",
+      "Eşikli tam taramanın seçtiği modelin dış test Brier skoru, bugünkü tam taramanınkinden δ = 0.01 sınırında kötü değildir (Brier artışı için aşağı kalmama)."
+    ]
+  },
+  "families": {
+    "birincil": [
+      "H43",
+      "H44",
+      "H45"
+    ],
+    "ikincil": [
+      "H46",
+      "H47",
+      "H48"
+    ]
+  },
+  "analysis_plan": {
+    "soru": "Karar eşiğini iç doğrulamada macro F1'e göre seçmek, büyük ve dengesiz klinik veride seçilen modelin macro F1'ini artırır ve dört adaylı ucuz seçimi bugünkü tam taramadan iyi yapar mı?",
+    "keşifsel dayanak": "Keşifsel çalışmada (12 veri kümesi × 3 tohum, Bölüm 4.17 ve 4.20 verileri) eşikli tam tarama bugünkü tam taramadan macro F1'de ortalama +0.036 (%95 GA +0.026, +0.047) yüksek ve 12/12 veri kümesinde öndeydi; eşikli el ile %25 +0.032 (+0.023, +0.041), 12/12; weighted F1 değişimi +0.021 (alt sınır +0.0095). Eşikli el ile %25'in eşikli tam taramaya göre kaybı 0.0040 (üst sınır 0.0084), el ile %100'ün 0.0004 (0.0015). Seçilen modelin Brier skoru 0.108'den 0.084'e indi. Sınıf ağırlığı eşiğe ek kazanç sağlamadı (+0.001) ve kalibrasyonu bozdu.",
+    "veri kümeleri": "Ön kayıtta listelenen 6 birincil aday. Kopyalar çıkarıldıktan sonra ≥ 5000 tekil satır, ikili hedef, azınlık sınıf ≥ 100 kayıt ve oranı ≤ %20, önceki çalışmaların (ana 19, bağımsız 15, OpenML 52, Bölüm 4.17 ve 4.20) kaynaklarıyla aynı aileden olmayan ve satır örtüşmesi ≤ %20. Uygun birincil aday 6'dan azsa yedek eklenir. Ortak kurum (CDC/NCHS) farklı veri sistemleri aynı aile sayılmaz; aynı kişileri içermezler.",
+    "hazırlık": "hazirla_dengesizlik.py içindeki önceden yazılmış beyaz listeli dönüşümler. intake adımı benchmark.buyuk_veri ile aynıdır: hedef eksikleri ve kopyalar çıkarılır, 30000 satırdan büyük veride hedefe göre tabakalı sabit örneklem (tohum 2026) alınır.",
+    "protokol": "benchmark.dengesizlik run: 3 tohum (0, 1, 2), %80/%20 dış bölme, %25 alt örneklem, 5 × 1 tabakalı CV, 12 model. Keşifsel çalışmayla aynıdır.",
+    "dengeleme biçimleri": "Mevcut: kayıttaki ayarlar, karar predict ile. Eşik: aynı modeller, ikili sınıfta karar eşiği 0.01–0.99 ızgarasında kat dışı olasılıklarla macro F1'i en yüksek yapan değer; iç doğrulama skoru çapraz uydurmayla (her katın eşiği diğer katlardan), final eşik tüm kat dışı olasılıklardan; %25 koşulunda eşik alt örneklemden. Ağırlık ve Ağırlık + eşik: tüm modeller sınıf dengeli (eautomllite.imbalance). Pozitif sınıf azınlık sınıfıdır.",
+    "seçim kuralı": "Ana deneyle aynı: macro F1'de en iyiye 0.005 yakın adaylardan fit süresi en kısa olan. Seçilen model dış eğitimin tamamıyla eğitilip dış testte bir kez değerlendirilir.",
+    "metrikler": "Birincil: dış test macro F1. İkincil: weighted F1 ve Brier skoru. Bilgi amaçlı: duyarlılık, özgüllük, PPV, NPV, PR-AUC, kalibrasyon eğimi ve büyük ölçekte kalibrasyon farkı.",
+    "karar kuralı": "Üstünlük (H43, H44): Holm düzeltmeli tek yönlü Wilcoxon p < 0.05 ve bootstrap alt sınırı > 0. Aşağı kalmama (H45–H48): üst sınır ≤ δ ve Holm düzeltmeli Wilcoxon p < 0.05. Birim veri kümesidir (tohumlar önce ortalanır). B = 10000, tohum 2026.",
+    "aileler": "Birincil H43–H45 ve ikincil H46–H48 ayrı Holm ile düzeltilir.",
+    "bilgi amaçlı": "Ağırlık ve Ağırlık + eşik biçimleri, Scout %25, Meta-B %25 (OpenML + Bölüm 4.17 deneyimi), seçilen modeller, eşik değerleri, veri kümesi bazında tablolar ve klinik ölçütler.",
+    "raporlama": "Sonuçlar desteklensin ya da desteklenmesin bu plana göre raporlanır. Her sapma gerekçesiyle belirtilir."
+  },
+  "candidates": [
+    {
+      "ad": "nhamcs_acil",
+      "rol": "birincil",
+      "kaynak": "NHAMCS 2022 acil servis kamu kullanım dosyası (CDC/NCHS)",
+      "gorev": "Acil servisten hastaneye yatış"
+    },
+    {
+      "ad": "dogum_erken",
+      "rol": "birincil",
+      "kaynak": "ABD doğum kayıtları 2023, NVSS Natality (CDC/NCHS)",
+      "gorev": "Erken doğum (< 37 hafta), doğum öncesi bilgilerle"
+    },
+    {
+      "ad": "nhis_kah",
+      "rol": "birincil",
+      "kaynak": "NHIS 2023 Sample Adult (CDC/NCHS)",
+      "gorev": "Koroner arter hastalığı tanısı"
+    },
+    {
+      "ad": "nsduh_depresyon",
+      "rol": "birincil",
+      "kaynak": "NSDUH 2023 kamu kullanım dosyası (SAMHSA)",
+      "gorev": "Erişkinlerde son bir yılda majör depresif dönem"
+    },
+    {
+      "ad": "meps_yatis",
+      "rol": "birincil",
+      "kaynak": "MEPS 2022 Full Year Consolidated, HC-243 (AHRQ)",
+      "gorev": "Yıl içinde hastane yatışı"
+    },
+    {
+      "ad": "vitaldb_yb",
+      "rol": "birincil",
+      "kaynak": "VitalDB (Seoul National University Hospital, CC BY 4.0)",
+      "gorev": "Ameliyat sonrası yoğun bakıma yatış"
+    },
+    {
+      "ad": "mimic_acil",
+      "rol": "yedek-1",
+      "kaynak": "MIMIC-IV-ED 2.2 + MIMIC-IV (PhysioNet, credentialed erişim)",
+      "gorev": "Acil başvurusu sonrası hastanede ölüm"
+    }
+  ],
+  "excluded": [
+    {
+      "veri": "Bölüm 4.14, 4.17 ve 4.20'nin veri kümeleri ve aynı kaynakların başka yılları (NHANES, BRFSS, SPARCS, SIVEP, Meksika COVID-19, WiDS/eICU, PhysioNet 2012 ve 2019 vb.)",
+      "neden": "Sonuçları görüldü ya da aynı aileden."
+    },
+    {
+      "veri": "VitalDB hastane içi ölüm",
+      "neden": "57 olgu (%0.9); en az 100 azınlık ölçütünü karşılamaz. VitalDB'de hedef yoğun bakımdır."
+    },
+    {
+      "veri": "INSPIRE (PhysioNet)",
+      "neden": "Credentialed erişim gerekir ve VitalDB ile aynı hastaneden (Seul Ulusal Üniversitesi Hastanesi)."
+    },
+    {
+      "veri": "NVSS doğum kayıtlarında yenidoğan yoğun bakımı (NICU)",
+      "neden": "Erken doğumla aynı veri ailesi; tek hedef seçildi."
+    },
+    {
+      "veri": "Hero DMC Heart Institute yatışları (Kaggle)",
+      "neden": "Yayında veri 'istek üzerine' denmiş; Kaggle kopyasının kaynağı doğrulanamadı."
+    },
+    {
+      "veri": "Şili DEIS hastane taburculukları",
+      "neden": "Değişken adları ve indirme adresi belgelerden doğrulanamadı."
+    },
+    {
+      "veri": "Arjantin COVID-19 vaka verisi",
+      "neden": "Öznitelikler yaş, cinsiyet ve il ile sınırlı; Meksika COVID-19 göreviyle benzer."
+    }
+  ],
+  "experience": {
+    "openml": {
+      "path": "openml_results/raw_f1_weighted",
+      "sha256": "2c6d7ee17658ce2933ed4ddc3438eb6f691a63632ff5c7aada0f1c0bc8eb9dcb",
+      "files": 52
+    },
+    "buyuk_klinik": {
+      "path": "buyuk_results/raw_f1_weighted",
+      "sha256": "b8b002f0450bccd8d855fc2b4ffaa98f47bd9cecc8fb43bd3d40a230a4f1774b",
+      "files": 18
+    }
+  },
+  "constants": {
+    "delta": 0.01,
+    "delta_brier": 0.01,
+    "alpha": 0.05,
+    "min_rows": 5000,
+    "min_minority": 100,
+    "max_minority_share": 0.2,
+    "min_datasets": 6,
+    "max_rows": 30000,
+    "cap_seed": 2026
+  },
+  "code_sha256": {
+    "benchmark/confirm.py": "262749dfe65198a769354f69580c6fe1c02f9990bedce5bff6688f6a352508df",
+    "benchmark/meta_eval.py": "c7112c0b5c6ae1907fed79a87ec866a09b1158a7d24865ab64b4e6b19a5266c0",
+    "benchmark/portfolio.py": "53671cab77776917a4037d915c68d210efe219a8c25d85a4aaadfa299a16adbe",
+    "benchmark/analyze.py": "c03abc3d85829e9aab9498df47e3be7626addb44d566f5147fb5f7973bc5980a",
+    "benchmark/tables.py": "83b3ec21a932cb766e2d20abd118cdd62de190c40f50445770b72267491b2d81",
+    "benchmark/run.py": "39050973e2d8d71396469ff2b4a001c67343d52d8bdef4504e0194ae6a67ca77",
+    "eautomllite/meta.py": "be135c21fb70c54b8979a39876a6795fb0d7bead6176da98e3a674a080d70efe",
+    "eautomllite/data.py": "61114fac68d4e53cd92c99c1daca53cc51647391db59bae8142e417bcd8c7c82",
+    "eautomllite/evaluation.py": "fb6c08257fed71c51c35006a76da2547744b242f252eed6a44a73bdd226de9bf",
+    "eautomllite/models.py": "14e1600402942fd709c1838e99e65fde4389c424a7180802e14f9468a115dc78",
+    "eautomllite/preprocessing.py": "ccaf03c95e8062cffc9105569a38186dc6b294ebc14df9b3fdf0a02a07cfe316",
+    "eautomllite/config.py": "d8a550a0407ca6e272b7ad6599411ab1576d43b1e94517868675f284b2f16c5d",
+    "benchmark/dengesizlik_onkayit.py": "2f45c4147ebd292d2cc7719c878e0dae93879dbe12a9522b200108c09ba9558d",
+    "hazirla_dengesizlik.py": "8567830a110a13e441f083a7856cff8ca80b1f0d6c38a71848416cfb81f2f186",
+    "benchmark/dengesizlik.py": "2ec5bc88cc7f321dfc556bf33a0ed442f34c92aab25604396c4b82f5016c448a",
+    "eautomllite/imbalance.py": "b02391b2c405539b7f150310c053db6ac4670aa444b770ad523688290fa79687",
+    "eautomllite/clinical.py": "9ec75084cfceaf5e5c1a9abd3c05a5f1dbcfe0fd1b262d76b5ecf6acc910cd8f",
+    "benchmark/buyuk_veri.py": "9c605b07cf5cb2ab2bde12cd9e9d2edf0fff5ea06c19926fd1845663cafe2a4d",
+    "benchmark/meta_dengesiz.py": "991063847aa3e6d1425d5c481397d092bf8b3d2a2f74179e80e224e9dde4222c"
+  },
+  "python": "3.12.6"
+}
