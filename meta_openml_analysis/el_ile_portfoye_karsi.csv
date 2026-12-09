@@ -1,0 +1,26 @@
+Oran,Koşul,Fark (koşul − el ile),p (çift yönlü),Veri kümesi
+15,Meta ile (OpenML + klinik),0.0041,0.1568,18
+15,Meta ile (OpenML),0.0049,0.8106,18
+15,Öğrenilmiş portföy (OpenML + klinik),0.0058,0.1634,18
+15,Öğrenilmiş portföy (OpenML),0.0049,0.433,18
+15,Öğrenilmiş portföy (yalnız klinik),0.0067,0.0248,18
+20,Meta ile (OpenML + klinik),-0.0012,0.7171,19
+20,Meta ile (OpenML),0.001,0.444,19
+20,Öğrenilmiş portföy (OpenML + klinik),-0.0004,0.888,19
+20,Öğrenilmiş portföy (OpenML),0.0015,0.9519,19
+20,Öğrenilmiş portföy (yalnız klinik),-0.0016,0.9199,19
+25,Meta ile (OpenML + klinik),0.0115,0.0217,19
+25,Meta ile (OpenML),0.0043,0.1977,19
+25,Öğrenilmiş portföy (OpenML + klinik),0.0063,0.2049,19
+25,Öğrenilmiş portföy (OpenML),0.0078,0.0207,19
+25,Öğrenilmiş portföy (yalnız klinik),0.0113,0.0106,19
+30,Meta ile (OpenML + klinik),-0.0009,0.9519,19
+30,Meta ile (OpenML),-0.0032,0.8248,19
+30,Öğrenilmiş portföy (OpenML + klinik),-0.0034,0.7936,19
+30,Öğrenilmiş portföy (OpenML),-0.0014,0.4207,19
+30,Öğrenilmiş portföy (yalnız klinik),0.0,0.6435,19
+100,Meta ile (OpenML + klinik),0.0011,0.9196,19
+100,Meta ile (OpenML),-0.0024,0.1994,19
+100,Öğrenilmiş portföy (OpenML + klinik),-0.0026,0.3652,19
+100,Öğrenilmiş portföy (OpenML),-0.0001,0.5869,19
+100,Öğrenilmiş portföy (yalnız klinik),0.0058,0.0671,19

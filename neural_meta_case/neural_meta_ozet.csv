@@ -1,0 +1,25 @@
+K,yontem,weighted_f1,macro_f1,meta_cpu_s
+5,FOMAML,0.8135,0.7925,1.2505
+5,Havuzlanmış ön eğitim,0.7805,0.7569,
+5,Lojistik regresyon (yalnız destek),0.7666,0.7425,
+5,MAML,0.8139,0.7929,1.8307
+5,Rastgele başlangıç (15 adım),0.6724,0.6455,
+5,Rastgele başlangıç (200 adım),0.7552,0.7299,
+5,Rastgele orman (yalnız destek),0.7761,0.7527,
+5,Reptile,0.7918,0.7687,1.2773
+10,FOMAML,0.8134,0.7902,1.2505
+10,Havuzlanmış ön eğitim,0.7966,0.7683,
+10,Lojistik regresyon (yalnız destek),0.7906,0.7651,
+10,MAML,0.8128,0.7896,1.8307
+10,Rastgele başlangıç (15 adım),0.6751,0.6445,
+10,Rastgele başlangıç (200 adım),0.7887,0.7628,
+10,Rastgele orman (yalnız destek),0.8117,0.7882,
+10,Reptile,0.8033,0.7778,1.2773
+20,FOMAML,0.8166,0.7852,1.2505
+20,Havuzlanmış ön eğitim,0.8116,0.7778,
+20,Lojistik regresyon (yalnız destek),0.8161,0.783,
+20,MAML,0.8162,0.7848,1.8307
+20,Rastgele başlangıç (15 adım),0.705,0.6631,
+20,Rastgele başlangıç (200 adım),0.8182,0.7844,
+20,Rastgele orman (yalnız destek),0.833,0.8022,
+20,Reptile,0.8139,0.7804,1.2773

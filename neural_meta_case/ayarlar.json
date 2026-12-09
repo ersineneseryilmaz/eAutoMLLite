@@ -1,0 +1,24 @@
+{
+  "hiperparametreler": {
+    "iterations": 300,
+    "inner_steps": 5,
+    "inner_lr": 0.02,
+    "outer_lr": 0.05,
+    "hidden": 16,
+    "support": 16,
+    "query": 8,
+    "adapt_steps": 15,
+    "batch": 32
+  },
+  "tekrar": 20,
+  "hedefler": [
+    "Cleveland",
+    "Macaristan",
+    "VA"
+  ],
+  "K": [
+    5,
+    10,
+    20
+  ]
+}

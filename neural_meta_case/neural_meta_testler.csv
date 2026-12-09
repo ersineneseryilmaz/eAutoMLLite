@@ -1,0 +1,28 @@
+K,yontem,referans,ort_fark_macro_f1,kazanma_orani,wilcoxon_p
+5,Reptile,Lojistik regresyon (yalnız destek),0.0262,0.617,0.00831179538163608
+5,Reptile,Havuzlanmış ön eğitim,0.0118,0.567,0.16636416104745466
+5,Reptile,Rastgele başlangıç (200 adım),0.0389,0.7,2.804925885783873e-05
+5,FOMAML,Lojistik regresyon (yalnız destek),0.05,0.767,0.00010785598324779055
+5,FOMAML,Havuzlanmış ön eğitim,0.0356,0.7,4.5360729749017466e-05
+5,FOMAML,Rastgele başlangıç (200 adım),0.0626,0.8,5.971350979918712e-06
+5,MAML,Lojistik regresyon (yalnız destek),0.0504,0.75,7.250752330598026e-05
+5,MAML,Havuzlanmış ön eğitim,0.036,0.7,4.394608446499839e-05
+5,MAML,Rastgele başlangıç (200 adım),0.063,0.8,4.841171098703148e-06
+10,Reptile,Lojistik regresyon (yalnız destek),0.0127,0.517,0.3027169797922159
+10,Reptile,Havuzlanmış ön eğitim,0.0095,0.583,0.10532840572331337
+10,Reptile,Rastgele başlangıç (200 adım),0.015,0.6,0.06357852752398607
+10,FOMAML,Lojistik regresyon (yalnız destek),0.0251,0.533,0.07976323100353154
+10,FOMAML,Havuzlanmış ön eğitim,0.0219,0.7,0.0025423300756576787
+10,FOMAML,Rastgele başlangıç (200 adım),0.0274,0.667,0.003997147398973448
+10,MAML,Lojistik regresyon (yalnız destek),0.0245,0.517,0.09042336238456969
+10,MAML,Havuzlanmış ön eğitim,0.0214,0.7,0.0030827433042271415
+10,MAML,Rastgele başlangıç (200 adım),0.0268,0.633,0.005391096465653226
+20,Reptile,Lojistik regresyon (yalnız destek),-0.0026,0.5,0.5658290631390369
+20,Reptile,Havuzlanmış ön eğitim,0.0026,0.583,0.606334867988235
+20,Reptile,Rastgele başlangıç (200 adım),-0.004,0.417,0.36326674602121933
+20,FOMAML,Lojistik regresyon (yalnız destek),0.0022,0.417,0.7909958203557419
+20,FOMAML,Havuzlanmış ön eğitim,0.0074,0.6,0.13315729045791624
+20,FOMAML,Rastgele başlangıç (200 adım),0.0008,0.4,0.9647691997243222
+20,MAML,Lojistik regresyon (yalnız destek),0.0017,0.4,0.8023596079110755
+20,MAML,Havuzlanmış ön eğitim,0.0069,0.583,0.1350696885833801
+20,MAML,Rastgele başlangıç (200 adım),0.0004,0.4,0.9354597403431613

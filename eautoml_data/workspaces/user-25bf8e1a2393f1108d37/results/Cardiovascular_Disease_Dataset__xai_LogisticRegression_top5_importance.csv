@@ -1,0 +1,13 @@
+feature,importance,source,selected_top_k
+slope,0.34090541168151944,SHAP mean(|value|),True
+restingrelectro,0.04680060647895392,SHAP mean(|value|),True
+chestpain,0.04644197646243,SHAP mean(|value|),True
+oldpeak,0.042926372791058806,SHAP mean(|value|),True
+restingBP,0.04202302315765349,SHAP mean(|value|),True
+gender,0.0370526632639371,SHAP mean(|value|),False
+fastingbloodsugar,0.017755089832912047,SHAP mean(|value|),False
+maxheartrate,0.013240141348184159,SHAP mean(|value|),False
+noofmajorvessels,0.007981011976784122,SHAP mean(|value|),False
+age,0.005234717026840003,SHAP mean(|value|),False
+serumcholestrol,0.0017470974986979165,SHAP mean(|value|),False
+exerciseangia,0.0011994431989747877,SHAP mean(|value|),False

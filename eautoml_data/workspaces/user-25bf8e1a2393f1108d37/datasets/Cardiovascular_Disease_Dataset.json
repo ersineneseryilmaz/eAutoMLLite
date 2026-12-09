@@ -1,0 +1,13 @@
+{
+  "name": "Cardiovascular_Disease_Dataset",
+  "target": "target",
+  "risk_class": "1",
+  "report": {
+    "removed_duplicates": [],
+    "removed_ids": {
+      "patientid": "exact_id_name"
+    },
+    "dropped_missing_target_rows": 0
+  },
+  "saved_at": "2026-11-25T17:30:32.085807+00:00"
+}
