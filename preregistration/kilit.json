@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-11-15T14:36:53+00:00",
+  "hypotheses": {
+    "H13": [
+      "birincil",
+      "OpenML deneyimine dayalı meta önerisi (4 aday), %25 Scout ile, 12 modelli tam veri taramasına δ = 0.01 sınırında eşdeğerdir (tek yönlü %95 bootstrap üst sınırı ≤ δ ve tek yönlü Wilcoxon, kayıp − δ < 0)."
+    ],
+    "H14": [
+      "birincil",
+      "Aynı koşulda (%25 Scout) meta önerisinin CPU maliyeti, el ile tanımlı portföyün (LR, RF, ET, GB) CPU maliyetinden düşüktür (tek yönlü eşleştirilmiş Wilcoxon, log oran < 0)."
+    ],
+    "H15": [
+      "ikincil",
+      "Varsayılan ayarlarla %25 Scout (12 model), tam veri taramasına δ = 0.01 sınırında eşdeğerdir (ana bulgunun bağımsız verilerde tekrarı; düzeltmesiz α = 0.05)."
+    ]
+  },
+  "analysis_plan": {
+    "delta": 0.01,
+    "alpha": 0.05,
+    "percent": 25,
+    "unit": "veri kümesi (tohumlar önce veri kümesi içinde ortalanır)",
+    "metric": "f1_weighted (dış test)",
+    "multiplicity": "H13 ve H14 Holm ile düzeltilir; H15 ikincildir",
+    "meta": "eautomllite.meta.recommend, temel profil, ilk 3 + keşif, kaynak = yalnız OpenML deneyim tabanı",
+    "reference": "12 model, %100 tam veri taraması, seçim kuralı ana deneyle aynı",
+    "cost": "seçim aşaması CPU (iç CV + ilk 2 modelin final eğitimi; meta öneri süresi dahil)",
+    "datasets": "100-5000 satır, en küçük sınıf ≥ 10, ana 19 veri kümesi ve OpenML kaynaklarıyla örtüşmeyen, sızıntı denetiminden geçen açık klinik sınıflandırma görevleri; en az 10 veri kümesi",
+    "protocol": "benchmark.run varsayılanları: 5 tohum, %80/%20 dış bölme, 5×5 tabakalı CV, Scout %15-%30",
+    "reporting": "Sonuç ne olursa olsun raporlanır; ön kayıttan her sapma gerekçesiyle belirtilir.",
+    "descriptive": "El ile portföy (%25, %100), meta önerisi %100, CPU/duvar hızlanmaları, veri kümesi bazında tablolar"
+  },
+  "code_sha256": {
+    "benchmark/confirm.py": "262749dfe65198a769354f69580c6fe1c02f9990bedce5bff6688f6a352508df",
+    "benchmark/meta_eval.py": "c7112c0b5c6ae1907fed79a87ec866a09b1158a7d24865ab64b4e6b19a5266c0",
+    "benchmark/portfolio.py": "53671cab77776917a4037d915c68d210efe219a8c25d85a4aaadfa299a16adbe",
+    "benchmark/analyze.py": "c03abc3d85829e9aab9498df47e3be7626addb44d566f5147fb5f7973bc5980a",
+    "benchmark/tables.py": "83b3ec21a932cb766e2d20abd118cdd62de190c40f50445770b72267491b2d81",
+    "benchmark/run.py": "39050973e2d8d71396469ff2b4a001c67343d52d8bdef4504e0194ae6a67ca77",
+    "eautomllite/meta.py": "be135c21fb70c54b8979a39876a6795fb0d7bead6176da98e3a674a080d70efe",
+    "eautomllite/data.py": "61114fac68d4e53cd92c99c1daca53cc51647391db59bae8142e417bcd8c7c82",
+    "eautomllite/evaluation.py": "fb6c08257fed71c51c35006a76da2547744b242f252eed6a44a73bdd226de9bf",
+    "eautomllite/models.py": "14e1600402942fd709c1838e99e65fde4389c424a7180802e14f9468a115dc78",
+    "eautomllite/preprocessing.py": "ccaf03c95e8062cffc9105569a38186dc6b294ebc14df9b3fdf0a02a07cfe316",
+    "eautomllite/config.py": "d8a550a0407ca6e272b7ad6599411ab1576d43b1e94517868675f284b2f16c5d"
+  },
+  "sources": {
+    "path": "openml_results/raw_f1_weighted",
+    "files": 52,
+    "sha256": "2c6d7ee17658ce2933ed4ddc3438eb6f691a63632ff5c7aada0f1c0bc8eb9dcb"
+  },
+  "main_datasets": {
+    "breast_cancer": "breast_cancer",
+    "cardiovascular": "cardiovascular_india",
+    "fetal_iugr": "fetal_iugr",
+    "ilpd": "ilpd",
+    "student_depression": "student_mental",
+    "thyroid_recurrence": "thyroid_diff",
+    "diabetes": "pima",
+    "heart_cleveland": "uci_heart",
+    "heart_failure": "heart_failure",
+    "heart_statlog_combined": "uci_heart",
+    "hepatitis": "hepatitis",
+    "kidney": "ckd",
+    "lung_result": "lung_synthetic",
+    "lung_level": "lung_synthetic",
+    "mammographic": "mammographic",
+    "parkinsons": "parkinsons",
+    "sleep_disorder": "sleep_health",
+    "dermatology": "dermatology",
+    "fetal_health": "ctg"
+  },
+  "python": "3.12.6"
+}

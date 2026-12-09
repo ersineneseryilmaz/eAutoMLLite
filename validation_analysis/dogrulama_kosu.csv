@@ -1,0 +1,451 @@
+dataset,seed,condition,f1,cpu,wall,memory,candidates
+aids_actg175,0,Tam tarama (12),0.716133224486732,133.09375,110.33600940002361,27.65234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,0,Scout %25 (12),0.716133224486732,66.953125,56.2050363002345,29.15234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,0,El ile portföy %25,0.6840559575152952,28.15625,24.049433800100815,29.15234375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,0,El ile portföy %100,0.7252081065214138,47.75,31.482804900035262,29.15234375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,0,Meta (OpenML) %25,0.7252081065214138,12.464317100006156,10.962317100027576,1.0078125,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+aids_actg175,0,Meta (OpenML) %100,0.7252081065214138,17.948692100006156,16.189256999932695,1.1953125,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+appendicitis,0,Tam tarama (12),0.9615384615384616,171.15625,136.31257880001795,5.09765625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,0,Scout %25 (12),0.9615384615384616,118.09375,97.93877750006504,5.09765625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,0,El ile portföy %25,0.974419941471572,42.375,40.79430280002998,2.640625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,0,El ile portföy %100,0.974419941471572,55.578125,49.95293600007426,2.640625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,0,Meta (OpenML) %25,0.9615384615384616,33.98670469998615,29.454580000019632,5.09765625,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+appendicitis,0,Meta (OpenML) %100,0.9615384615384616,46.59607969998615,40.192482199985534,5.09765625,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+bone_marrow,0,Tam tarama (12),0.6815191387559809,52.15625,42.27730370010249,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,0,Scout %25 (12),0.5486842105263158,47.84375,37.55827940016752,0.52734375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,0,El ile portföy %25,0.47368421052631576,22.296875,21.80893310008105,0.52734375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,0,El ile portföy %100,0.5051691729323308,23.984375,22.805274000100326,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,0,Meta (OpenML) %25,0.6586099394828535,9.891859300027136,9.880663100106176,0.01953125,GradientBoosting|LightGBM|MLP|LogisticRegression
+bone_marrow,0,Meta (OpenML) %100,0.6586099394828535,13.579359300027136,13.608557600178756,1.0078125,GradientBoosting|LightGBM|MLP|LogisticRegression
+breast_coimbra,0,Tam tarama (12),0.5424637681159421,36.09375,34.13529949990334,0.5,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,0,Scout %25 (12),0.6666666666666666,34.1875,32.50438869994832,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,0,El ile portföy %25,0.662004662004662,21.421875,21.06880559993442,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,0,El ile portföy %100,0.7088405797101448,20.609375,19.957903500064276,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,0,Meta (OpenML) %25,0.662004662004662,8.459287800011225,7.030810299969744,1.0234375,LightGBM|MLP|XGBoost|LogisticRegression
+breast_coimbra,0,Meta (OpenML) %100,0.5424637681159421,10.490537800011225,9.13823349995073,0.1875,LightGBM|MLP|XGBoost|LogisticRegression
+cervical_cancer,0,Tam tarama (12),0.8906517791484699,95.0625,80.31478539999807,12.27734375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,0,Scout %25 (12),0.9023192006080718,73.59375,58.51016829977743,1.29296875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,0,El ile portföy %25,0.9085115483319077,31.609375,29.24941899999976,2.92578125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,0,El ile portföy %100,0.8976791268085466,35.484375,29.964662000071257,5.87890625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,0,Meta (OpenML) %25,0.9023192006080718,21.11538750003092,20.44975050003268,1.3984375,GradientBoosting|MLP|LightGBM|LogisticRegression
+cervical_cancer,0,Meta (OpenML) %100,0.9023192006080718,43.14663750003092,41.503455300058704,7.64453125,GradientBoosting|MLP|LightGBM|LogisticRegression
+cirrhosis,0,Tam tarama (12),0.6363480959394067,93.015625,77.79451570013771,3.85546875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,0,Scout %25 (12),0.663704562284684,68.671875,56.75102889997652,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,0,El ile portföy %25,0.6542146913410173,32.515625,31.676900100021157,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,0,El ile portföy %100,0.6542146913410173,39.203125,36.851541500072926,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,0,Meta (OpenML) %25,0.638871975019516,19.892067899985705,18.341465400066227,1.03125,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+cirrhosis,0,Meta (OpenML) %100,0.6363480959394067,27.032692899985705,25.097433300106786,3.85546875,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+early_diabetes,0,Tam tarama (12),0.8989042948308278,73.203125,58.23046430008253,0.5,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,0,Scout %25 (12),0.8655545800409716,66.546875,51.39489830011735,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,0,El ile portföy %25,0.8989042948308278,26.265625,25.755398600071203,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,0,El ile portföy %100,0.8989042948308278,28.359375,27.626639700029045,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,0,Meta (OpenML) %25,0.9010699236532415,15.562672699976247,12.817113200086169,1.0234375,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+early_diabetes,0,Meta (OpenML) %100,0.8823529411764706,16.047047699976247,14.11480710003525,0.19140625,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+glioma_grading,0,Tam tarama (12),0.8814658123168762,76.671875,62.913708699983545,8.10546875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,0,Scout %25 (12),0.8814658123168762,51.5625,41.67526349995751,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,0,El ile portföy %25,0.8814658123168762,23.25,21.690919500018936,2.25390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,0,El ile portföy %100,0.8814658123168762,30.4375,25.59526199992979,8.10546875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,0,Meta (OpenML) %25,0.8814658123168762,9.916715100000147,8.106503700022586,1.62890625,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+glioma_grading,0,Meta (OpenML) %100,0.8814658123168762,12.010465100000147,9.965506399981678,1.0234375,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+haberman,0,Tam tarama (12),0.7301356840376805,33.25,31.653237000049558,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,0,Scout %25 (12),0.7301356840376805,32.78125,30.859193000069354,1.01953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,0,El ile portföy %25,0.6829190056134722,18.8125,18.59912620007526,0.8984375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,0,El ile portföy %100,0.7735653994634561,19.921875,19.18969670002116,0.484375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,0,Meta (OpenML) %25,0.7735653994634561,7.1816155999549665,5.2968950000358745,1.01953125,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+haberman,0,Meta (OpenML) %100,0.7735653994634561,6.3534905999549665,5.410050400008913,1.0234375,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+hcv_egypt,0,Tam tarama (12),0.2519679343481088,169.015625,143.8142213000101,27.015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,0,Scout %25 (12),0.1952177769730147,84.328125,71.72688400006155,29.40625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,0,El ile portföy %25,0.2307703469232172,42.09375,37.46913759992458,29.40625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,0,El ile portföy %100,0.2307703469232172,79.640625,61.1088873000117,29.40625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,0,Meta (OpenML) %25,0.2307703469232172,28.70474680000916,26.33889320009621,1.6953125,XGBoost|MLP|LightGBM|LogisticRegression
+hcv_egypt,0,Meta (OpenML) %100,0.2307703469232172,66.51724680000916,65.11806849995628,3.7734375,XGBoost|MLP|LightGBM|LogisticRegression
+maternal_health,0,Tam tarama (12),0.6885846244852456,53.1875,49.420592900016345,4.1015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,0,Scout %25 (12),0.6631488169949707,42.8125,40.57799880008679,1.71484375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,0,El ile portföy %25,0.6199290905173258,27.234375,26.352035300049465,1.82421875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,0,El ile portföy %100,0.6984845220139337,28.109375,26.162866599974222,4.1015625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,0,Meta (OpenML) %25,0.6631488169949707,14.548678299994208,14.60084100003587,1.02734375,GradientBoosting|MLP|LightGBM|LogisticRegression
+maternal_health,0,Meta (OpenML) %100,0.6984845220139337,23.798678299994208,23.81757050001761,1.015625,GradientBoosting|MLP|LightGBM|LogisticRegression
+mi_complications,0,Tam tarama (12),0.732766451651083,184.09375,133.59650569985388,13.6953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,0,Scout %25 (12),0.7529438834898893,100.484375,76.34111009992193,5.7734375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,0,El ile portföy %25,0.7529438834898893,38.0,32.8356318998849,6.4609375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,0,El ile portföy %100,0.7529438834898893,64.1875,42.73285989993019,13.6953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,0,Meta (OpenML) %25,0.7529438834898893,24.171085299982224,19.92844549997244,5.7734375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+mi_complications,0,Meta (OpenML) %100,0.732766451651083,35.139835299982224,28.804724499874283,5.7734375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+retinopathy,0,Tam tarama (12),0.7263200740055503,100.9375,82.47799730004044,4.13671875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,0,Scout %25 (12),0.6855467531657414,58.4375,49.3633140999591,1.3671875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,0,El ile portföy %25,0.6855467531657414,26.390625,23.301589300041087,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,0,El ile portföy %100,0.6855467531657414,43.0625,30.589455200068187,2.78515625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,0,Meta (OpenML) %25,0.6855467531657414,21.08228530001361,21.11413789994549,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+retinopathy,0,Meta (OpenML) %100,0.7263200740055503,44.17603530001361,44.268895900051575,1.0234375,GradientBoosting|MLP|LightGBM|LogisticRegression
+thoracic_surgery,0,Tam tarama (12),0.7747720364741643,89.953125,72.14815279986942,1.890625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,0,Scout %25 (12),0.7553820974442905,67.53125,54.290797600115184,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,0,El ile portföy %25,0.7927973839554934,26.546875,26.109627300000284,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,0,El ile portföy %100,0.7747720364741643,33.03125,30.299116399954073,1.890625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,0,Meta (OpenML) %25,0.7927973839554934,14.110872799996287,12.978604100004304,1.0234375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+thoracic_surgery,0,Meta (OpenML) %100,0.7927973839554934,17.767122799996287,15.215041999879759,1.0078125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+vertebral_column,0,Tam tarama (12),0.9044012015149536,45.953125,44.45802649995312,1.6015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,0,Scout %25 (12),0.8892953720728463,38.9375,37.572316400066484,1.5546875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,0,El ile portföy %25,0.8709677419354839,24.734375,24.144663600018248,1.5546875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,0,El ile portföy %100,0.9044012015149536,27.0,26.11045859992737,1.6015625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,0,Meta (OpenML) %25,0.9044012015149536,14.269884400011506,14.28024070005631,1.015625,GradientBoosting|MLP|LightGBM|LogisticRegression
+vertebral_column,0,Meta (OpenML) %100,0.9044012015149536,19.207384400011506,19.23443850001786,1.0390625,GradientBoosting|MLP|LightGBM|LogisticRegression
+aids_actg175,1,Tam tarama (12),0.7240942462024124,136.921875,113.21111389994621,24.96875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,1,Scout %25 (12),0.7240942462024124,69.921875,60.20230369991623,7.48046875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,1,El ile portföy %25,0.7134444928042064,27.75,24.02256989997113,29.85546875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,1,El ile portföy %100,0.7134444928042064,48.546875,31.858407100022305,29.85546875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,1,Meta (OpenML) %25,0.7134444928042064,12.502029999974184,10.779248199891299,7.48046875,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+aids_actg175,1,Meta (OpenML) %100,0.6683984873764467,19.267654999974184,16.71471659996314,7.69140625,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+appendicitis,1,Tam tarama (12),0.9743589743589743,172.15625,136.48002070002258,3.03515625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,1,Scout %25 (12),0.9742885803283883,118.859375,98.82700099999784,3.8671875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,1,El ile portföy %25,0.9807437268613739,42.40625,40.940709299989976,2.20703125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,1,El ile portföy %100,0.9807437268613739,56.453125,49.75752190005733,2.20703125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,1,Meta (OpenML) %25,0.9807437268613739,34.38976890000049,29.963613800005987,3.8671875,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+appendicitis,1,Meta (OpenML) %100,0.9743589743589743,45.98351890000049,39.945066300046165,3.03515625,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+bone_marrow,1,Tam tarama (12),0.4291230644476194,57.78125,47.702063299831934,1.01171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,1,Scout %25 (12),0.5265942634363686,52.1875,41.19247789995279,0.5078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,1,El ile portföy %25,0.5265942634363686,24.625,23.663683100021444,0.5078125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,1,El ile portföy %100,0.4924731182795698,26.953125,25.737807200057432,0.48828125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,1,Meta (OpenML) %25,0.4924731182795698,10.041352599975653,10.09962919994723,0.01953125,GradientBoosting|LightGBM|MLP|LogisticRegression
+bone_marrow,1,Meta (OpenML) %100,0.4924731182795698,13.572602599975653,13.58483810001053,1.01171875,GradientBoosting|LightGBM|MLP|LogisticRegression
+breast_coimbra,1,Tam tarama (12),0.8310023310023311,35.046875,33.58410639996873,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,1,Scout %25 (12),0.6523809523809524,34.890625,32.92809020000277,0.50390625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,1,El ile portföy %25,0.8310023310023311,21.078125,20.842160299944226,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,1,El ile portföy %100,0.8310023310023311,20.375,19.94994019996375,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,1,Meta (OpenML) %25,0.75,8.861167699971702,8.896016200014856,0.01953125,LightGBM|MLP|GradientBoosting|LogisticRegression
+breast_coimbra,1,Meta (OpenML) %100,0.8310023310023311,10.345542699971702,10.376693999976851,1.0234375,LightGBM|MLP|GradientBoosting|LogisticRegression
+cervical_cancer,1,Tam tarama (12),0.8993193736750101,117.40625,95.34862449986394,5.29296875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,1,Scout %25 (12),0.9023192006080718,105.140625,88.95709309988888,1.62890625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,1,El ile portföy %25,0.8932634730538923,52.625,49.046486599952914,1.62890625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,1,El ile portföy %100,0.8932634730538923,49.1875,41.41065549995983,5.29296875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,1,Meta (OpenML) %25,0.8993193736750101,30.438842200033832,29.989361299958546,0.640625,GradientBoosting|MLP|LightGBM|LogisticRegression
+cervical_cancer,1,Meta (OpenML) %100,0.8993193736750101,46.62634220003383,44.51644709991524,1.2890625,GradientBoosting|MLP|LightGBM|LogisticRegression
+cirrhosis,1,Tam tarama (12),0.7042207119166074,93.765625,78.34117419988615,9.57421875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,1,Scout %25 (12),0.7042207119166074,66.984375,54.58723130013095,1.015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,1,El ile portföy %25,0.7042207119166074,31.0625,30.016705500078388,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,1,El ile portföy %100,0.7042207119166074,41.421875,37.787651099963114,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,1,Meta (OpenML) %25,0.7015702338282983,18.80848970002262,16.64678980008466,1.24609375,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+cirrhosis,1,Meta (OpenML) %100,0.693551157836872,25.38661470002262,23.87619859998813,9.57421875,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+early_diabetes,1,Tam tarama (12),0.9227220299884659,72.53125,57.767306399997324,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,1,Scout %25 (12),0.9227220299884659,66.109375,51.462644000013825,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,1,El ile portföy %25,0.9227220299884659,25.9375,25.611993499915116,0.5078125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,1,El ile portföy %100,0.9227220299884659,27.953125,27.283379399974365,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,1,Meta (OpenML) %25,0.880065359477124,15.330427099950612,12.88466429989785,1.0234375,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+early_diabetes,1,Meta (OpenML) %100,0.902735797876463,16.04917709995061,14.101562599942554,1.0078125,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+glioma_grading,1,Tam tarama (12),0.8991919519130404,79.0625,64.63212399999611,4.45703125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,1,Scout %25 (12),0.8991919519130404,52.375,42.38431610004045,1.01171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,1,El ile portföy %25,0.8991919519130404,22.9375,21.58718370005954,2.125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,1,El ile portföy %100,0.8991919519130404,32.578125,27.07916500006104,4.45703125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,1,Meta (OpenML) %25,0.8991919519130404,10.200696400017478,8.372082800022326,1.01171875,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+glioma_grading,1,Meta (OpenML) %100,0.8991919519130404,11.653821400017478,10.006508900027256,1.0078125,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+haberman,1,Tam tarama (12),0.6268788682581786,35.6875,33.815698200138286,3.0546875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,1,Scout %25 (12),0.6268788682581786,31.75,30.657947599946056,1.00390625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,1,El ile portföy %25,0.6268788682581786,18.359375,18.294892200035974,0.59375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,1,El ile portföy %100,0.6268788682581786,20.265625,19.37275630008662,3.0546875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,1,Meta (OpenML) %25,0.6268788682581786,6.459391799988225,5.380220099934377,1.00390625,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+haberman,1,Meta (OpenML) %100,0.6268788682581786,6.490641799988225,5.525544100033585,1.0078125,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+hcv_egypt,1,Tam tarama (12),0.25169603957988784,170.328125,144.01140150002902,31.45703125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,1,Scout %25 (12),0.25169603957988784,82.875,71.98268089996418,2.63671875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,1,El ile portföy %25,0.2151378923314255,43.671875,39.303673800081015,23.33984375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,1,El ile portföy %100,0.24926205001449955,80.40625,60.92941680003423,31.45703125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,1,Meta (OpenML) %25,0.22225924881534917,27.814348199986853,26.33603000000585,2.63671875,XGBoost|MLP|LightGBM|LogisticRegression
+hcv_egypt,1,Meta (OpenML) %100,0.24926205001449955,66.36122319998685,65.01374650001526,2.65625,XGBoost|MLP|LightGBM|LogisticRegression
+maternal_health,1,Tam tarama (12),0.6642434488588335,52.71875,48.76591690006899,3.76953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,1,Scout %25 (12),0.6642434488588335,39.578125,38.29000060015824,1.01953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,1,El ile portföy %25,0.6403998301283513,24.3125,23.87616960000014,1.25390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,1,El ile portföy %100,0.6403998301283513,28.484375,25.904139199876226,3.76953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,1,Meta (OpenML) %25,0.6403998301283513,14.681010900007095,14.691512200108264,1.01953125,GradientBoosting|MLP|LightGBM|LogisticRegression
+maternal_health,1,Meta (OpenML) %100,0.6403998301283513,23.399760900007095,23.49502129998291,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+mi_complications,1,Tam tarama (12),0.7195323993391124,182.34375,133.19791000010446,10.33203125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,1,Scout %25 (12),0.7195323993391124,100.171875,77.19205960002728,2.31640625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,1,El ile portföy %25,0.7366584251746401,37.1875,32.93482209998183,4.875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,1,El ile portföy %100,0.7366584251746401,64.515625,43.49701270001242,10.33203125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,1,Meta (OpenML) %25,0.7195323993391124,25.21723910002038,20.57304110005498,2.31640625,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+mi_complications,1,Meta (OpenML) %100,0.7195323993391124,36.12348910002038,29.663570400094613,2.31640625,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+retinopathy,1,Tam tarama (12),0.721865718137974,101.09375,82.30006519996095,4.7890625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,1,Scout %25 (12),0.7250134791745725,55.96875,47.51301080000121,2.4140625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,1,El ile portföy %25,0.7250134791745725,25.3125,23.115505199995823,0.96484375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,1,El ile portföy %100,0.7250134791745725,42.90625,30.434600999986287,4.7890625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,1,Meta (OpenML) %25,0.7250134791745725,19.68453959998442,19.692057000065688,1.015625,GradientBoosting|MLP|LightGBM|LogisticRegression
+retinopathy,1,Meta (OpenML) %100,0.721865718137974,44.27828959998442,44.294553599960636,1.03125,GradientBoosting|MLP|LightGBM|LogisticRegression
+thoracic_surgery,1,Tam tarama (12),0.7664551449545851,85.984375,69.88134940015152,0.98046875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,1,Scout %25 (12),0.7664551449545851,69.6875,54.457258899929,1.1953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,1,El ile portföy %25,0.7664551449545851,27.046875,26.03658010001527,1.1953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,1,El ile portföy %100,0.7825874296894105,31.65625,29.334030700090807,1.1953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,1,Meta (OpenML) %25,0.768420605597316,15.584209799999371,13.035053999978118,1.0234375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+thoracic_surgery,1,Meta (OpenML) %100,0.768420605597316,16.81858479999937,15.083349200023804,0.1953125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+vertebral_column,1,Tam tarama (12),0.8896671977873313,48.078125,46.52856379997684,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,1,Scout %25 (12),0.8566867140513943,38.234375,37.28369429992745,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,1,El ile portföy %25,0.7898954707860324,24.109375,23.85696949996054,0.58203125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,1,El ile portföy %100,0.8896671977873313,29.1875,28.253122100024484,0.7578125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,1,Meta (OpenML) %25,0.8896671977873313,14.17138229997363,14.133728999935556,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+vertebral_column,1,Meta (OpenML) %100,0.8896671977873313,19.29638229997363,19.428832399949897,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+aids_actg175,2,Tam tarama (12),0.7319819087277285,136.984375,112.61258250003448,24.47265625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,2,Scout %25 (12),0.7061787511553868,71.28125,59.40321460011182,7.05859375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,2,El ile portföy %25,0.7061787511553868,27.578125,23.979653900081757,27.4921875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,2,El ile portföy %100,0.7061787511553868,48.9375,31.5912608000217,27.4921875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,2,Meta (OpenML) %25,0.7061787511553868,16.14455619995715,12.60137589997612,7.05859375,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+aids_actg175,2,Meta (OpenML) %100,0.7061787511553868,18.78518119995715,16.294612199941184,4.359375,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+appendicitis,2,Tam tarama (12),0.9488398829431438,172.3125,136.61490340001183,3.08203125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,2,Scout %25 (12),0.9422311805841218,118.625,97.60613929992542,2.3984375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,2,El ile portföy %25,0.9679882790119012,42.8125,41.02186209987849,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,2,El ile portföy %100,0.9679882790119012,55.390625,49.37079720001202,1.09765625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,2,Meta (OpenML) %25,0.9552821685875441,33.78202019998571,29.3546500998782,2.3984375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+appendicitis,2,Meta (OpenML) %100,0.9488398829431438,45.59452019998571,39.03449329995783,3.08203125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+bone_marrow,2,Tam tarama (12),0.42105263157894735,49.59375,39.36465180001687,1.05078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,2,Scout %25 (12),0.39260413189421756,45.0625,35.99752880015876,0.51171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,2,El ile portföy %25,0.39260413189421756,21.09375,20.87334919994464,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,2,El ile portföy %100,0.47514619883040937,23.09375,21.39355949993478,0.62890625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,2,Meta (OpenML) %25,0.3398256556151293,9.257874300004914,9.273238199937623,0.01953125,GradientBoosting|LightGBM|MLP|LogisticRegression
+bone_marrow,2,Meta (OpenML) %100,0.47368421052631576,12.507874300004914,12.519872799923178,1.05078125,GradientBoosting|LightGBM|MLP|LogisticRegression
+breast_coimbra,2,Tam tarama (12),0.7465034965034966,35.578125,33.52154110017,1.01171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,2,Scout %25 (12),0.75,32.609375,31.23185629985528,0.50390625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,2,El ile portföy %25,0.8743478260869565,19.28125,19.136702099989634,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,2,El ile portföy %100,0.7905797101449276,20.515625,19.977479200111702,0.5078125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,2,Meta (OpenML) %25,0.8743478260869565,8.79470049997326,8.813931699900422,0.0234375,MLP|LightGBM|GradientBoosting|LogisticRegression
+breast_coimbra,2,Meta (OpenML) %100,0.7465034965034966,10.20095049997326,10.221722900052555,1.01171875,MLP|LightGBM|GradientBoosting|LogisticRegression
+cervical_cancer,2,Tam tarama (12),0.912254570657391,88.8125,74.56717779999599,4.69140625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,2,Scout %25 (12),0.912254570657391,55.328125,45.91600140015362,1.03515625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,2,El ile portföy %25,0.8993193736750101,23.9375,22.67620560002979,0.94921875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,2,El ile portföy %100,0.8993193736750101,33.03125,28.57144019997213,4.69140625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,2,Meta (OpenML) %25,0.912254570657391,17.867245500034187,17.5020450000884,1.03515625,GradientBoosting|LightGBM|MLP|LogisticRegression
+cervical_cancer,2,Meta (OpenML) %100,0.912254570657391,39.33599550003419,38.69234510004753,1.65234375,GradientBoosting|LightGBM|MLP|LogisticRegression
+cirrhosis,2,Tam tarama (12),0.5963210420780334,92.9375,77.38045879988931,2.1484375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,2,Scout %25 (12),0.6417244493425786,66.703125,54.613319899945054,1.23046875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,2,El ile portföy %25,0.6417244493425786,31.078125,30.38016660005087,0.69140625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,2,El ile portföy %100,0.6417244493425786,40.671875,37.39697239996167,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,2,Meta (OpenML) %25,0.6347953878881712,19.16750810004305,17.223799900035374,1.23046875,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+cirrhosis,2,Meta (OpenML) %100,0.5963210420780334,25.49563310004305,23.61287769995397,2.1484375,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+early_diabetes,2,Tam tarama (12),0.9215686274509803,73.546875,58.39455320010893,1.046875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,2,Scout %25 (12),0.9215686274509803,65.515625,51.34606580005493,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,2,El ile portföy %25,0.9215686274509803,26.03125,25.459387800074182,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,2,El ile portföy %100,0.9215686274509803,28.40625,27.438932200078852,0.66796875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,2,Meta (OpenML) %25,0.9215686274509803,14.481521500041708,13.194387300056405,1.0234375,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+early_diabetes,2,Meta (OpenML) %100,0.8853238265002971,15.997146500041708,14.137190200097393,1.046875,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+glioma_grading,2,Tam tarama (12),0.857997557997558,77.828125,63.44312730018282,7.37109375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,2,Scout %25 (12),0.8098544973544974,52.546875,42.57889429992065,1.17578125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,2,El ile portföy %25,0.857997557997558,23.0,22.046809300023597,2.3671875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,2,El ile portföy %100,0.857997557997558,30.78125,25.90928940003505,7.37109375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,2,Meta (OpenML) %25,0.8098544973544974,10.67668259999482,8.475199900043663,1.17578125,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+glioma_grading,2,Meta (OpenML) %100,0.857997557997558,12.36418259999482,10.405422900046688,1.01171875,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+haberman,2,Tam tarama (12),0.7428543792619821,35.0,33.16843260015594,3.578125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,2,Scout %25 (12),0.6467432950191572,31.1875,30.264847499958705,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,2,El ile portföy %25,0.6745409762651142,18.984375,18.535875199944712,1.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,2,El ile portföy %100,0.7174254131914541,20.34375,19.386638400086667,3.578125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,2,Meta (OpenML) %25,0.7174254131914541,6.3562838999787346,5.496217599953525,1.0078125,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+haberman,2,Meta (OpenML) %100,0.7174254131914541,6.5906588999787346,5.589387700136285,1.0234375,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+hcv_egypt,2,Tam tarama (12),0.24788354283611813,169.953125,143.2935926998034,16.40234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,2,Scout %25 (12),0.22370046845452984,83.015625,72.41015099990182,1.75,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,2,El ile portföy %25,0.22370046845452984,40.8125,36.67762999993283,17.8515625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,2,El ile portföy %100,0.22370046845452984,80.15625,61.0594094999833,16.40234375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,2,Meta (OpenML) %25,0.22370046845452984,28.6425048999954,26.850714200001676,1.75,XGBoost|MLP|LightGBM|LogisticRegression
+hcv_egypt,2,Meta (OpenML) %100,0.22370046845452984,67.1268798999954,64.98324400000274,3.41015625,XGBoost|MLP|LightGBM|LogisticRegression
+maternal_health,2,Tam tarama (12),0.7010188393167116,51.75,48.71434629993746,2.15625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,2,Scout %25 (12),0.5978132978132978,40.1875,37.91739879990928,1.40234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,2,El ile portföy %25,0.5978132978132978,24.65625,23.735710499924608,2.16796875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,2,El ile portföy %100,0.7010188393167116,28.21875,25.957427999994252,2.15625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,2,Meta (OpenML) %25,0.5978132978132978,15.04815539997071,15.033636099891737,1.01171875,GradientBoosting|MLP|LightGBM|LogisticRegression
+maternal_health,2,Meta (OpenML) %100,0.7010188393167116,23.53253039997071,23.593617899925448,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+mi_complications,2,Tam tarama (12),0.7865591836589876,185.265625,133.2797172999708,2.30859375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,2,Scout %25 (12),0.7865591836589876,99.671875,76.3682179999305,2.30859375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,2,El ile portföy %25,0.7865591836589876,38.71875,33.392418599978555,6.07421875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,2,El ile portföy %100,0.7865591836589876,64.203125,42.7943893999327,3.73046875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,2,Meta (OpenML) %25,0.7865591836589876,25.142133000015747,20.74055689992383,2.30859375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+mi_complications,2,Meta (OpenML) %100,0.7865591836589876,36.14213300001575,29.14056819997495,2.30859375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+retinopathy,2,Tam tarama (12),0.7087075967510751,101.0,82.85900420002872,5.3515625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,2,Scout %25 (12),0.7087075967510751,56.90625,48.33513310010312,1.44921875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,2,El ile portföy %25,0.7087075967510751,25.90625,23.144131700042635,2.74609375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,2,El ile portföy %100,0.7087075967510751,42.453125,30.74832090002019,10.625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,2,Meta (OpenML) %25,0.7087075967510751,20.21964119997574,20.185966500081122,1.37109375,GradientBoosting|MLP|LightGBM|LogisticRegression
+retinopathy,2,Meta (OpenML) %100,0.7087075967510751,44.65714119997574,44.698372299957555,0.60546875,GradientBoosting|MLP|LightGBM|LogisticRegression
+thoracic_surgery,2,Tam tarama (12),0.8004082137555666,85.96875,69.4275332998368,3.484375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,2,Scout %25 (12),0.7939310102540456,66.28125,53.030462399940006,1.91796875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,2,El ile portföy %25,0.7825874296894105,25.921875,25.313421799975913,1.91796875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,2,El ile portföy %100,0.7825874296894105,30.90625,28.71387889998732,3.484375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,2,Meta (OpenML) %25,0.8214068755535062,13.574716400005855,12.700487300055102,1.0078125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+thoracic_surgery,2,Meta (OpenML) %100,0.8214068755535062,17.137216400005855,15.000442199991085,0.2109375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+vertebral_column,2,Tam tarama (12),0.8447918804455307,46.703125,43.89348530001007,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,2,Scout %25 (12),0.8005113166403489,39.046875,36.74481730005937,1.01171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,2,El ile portföy %25,0.8447918804455307,24.171875,23.684266299940646,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,2,El ile portföy %100,0.8447918804455307,26.921875,25.79167760000564,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,2,Meta (OpenML) %25,0.8258647174108799,13.73167970002396,13.754076000011992,1.01171875,GradientBoosting|MLP|LightGBM|LogisticRegression
+vertebral_column,2,Meta (OpenML) %100,0.8447918804455307,19.10667970002396,19.165605700050946,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+aids_actg175,3,Tam tarama (12),0.7125206046943455,135.75,111.73036999988835,21.015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,3,Scout %25 (12),0.7125206046943455,77.140625,64.29137799987802,6.296875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,3,El ile portföy %25,0.669483270237786,32.78125,28.0455929999589,2.48046875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,3,El ile portföy %100,0.669483270237786,48.265625,31.636406099947635,21.015625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,3,Meta (OpenML) %25,0.6831553175322331,14.088051100028679,12.24480159993982,6.296875,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+aids_actg175,3,Meta (OpenML) %100,0.669483270237786,19.46305110002868,16.71180940006161,3.01953125,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+appendicitis,3,Tam tarama (12),0.942378902221422,172.40625,135.64067659992725,4.3671875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,3,Scout %25 (12),0.9422311805841218,118.609375,98.13265969994245,1.02734375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,3,El ile portföy %25,0.9422311805841218,43.453125,41.406604400021024,0.4921875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,3,El ile portföy %100,0.9422311805841218,55.703125,49.90353419992607,1.1875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,3,Meta (OpenML) %25,0.9422311805841218,34.19722799997544,29.654284899996128,1.0390625,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+appendicitis,3,Meta (OpenML) %100,0.942378902221422,46.91597799997544,40.19815839990042,4.3671875,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+bone_marrow,3,Tam tarama (12),0.5753588516746412,52.03125,41.33138540008804,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,3,Scout %25 (12),0.6043724696356275,46.828125,37.39013769978192,0.50390625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,3,El ile portföy %25,0.6043724696356275,22.015625,21.605474099866115,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,3,El ile portföy %100,0.5753588516746412,23.25,22.17050799995195,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,3,Meta (OpenML) %25,0.6060883917109847,9.953245900047477,9.904376000049524,0.01953125,GradientBoosting|LightGBM|MLP|LogisticRegression
+bone_marrow,3,Meta (OpenML) %100,0.5753588516746412,13.359495900047477,13.372399100044277,1.0078125,GradientBoosting|LightGBM|MLP|LogisticRegression
+breast_coimbra,3,Tam tarama (12),0.6666666666666666,37.765625,35.81922750006197,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,3,Scout %25 (12),0.6666666666666666,33.125,31.301128799910657,0.48828125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,3,El ile portföy %25,0.662004662004662,19.34375,19.211702699947637,0.48828125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,3,El ile portföy %100,0.6666666666666666,22.421875,21.92473929998232,0.48828125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,3,Meta (OpenML) %25,0.6666666666666666,9.404210300010163,7.521190499945078,0.1875,LightGBM|MLP|XGBoost|LogisticRegression
+breast_coimbra,3,Meta (OpenML) %100,0.662004662004662,10.263585300010163,8.801206400094088,1.0234375,LightGBM|MLP|XGBoost|LogisticRegression
+cervical_cancer,3,Tam tarama (12),0.8963008562314623,82.890625,69.07573139993474,4.30859375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,3,Scout %25 (12),0.8963008562314623,54.28125,45.55040899995947,1.60546875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,3,El ile portföy %25,0.9023192006080718,23.96875,22.45809700002428,5.0859375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,3,El ile portföy %100,0.9023192006080718,31.96875,27.026357100054156,5.0859375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,3,Meta (OpenML) %25,0.8963008562314623,18.22345980000682,17.817952100012917,1.38671875,GradientBoosting|MLP|LightGBM|LogisticRegression
+cervical_cancer,3,Meta (OpenML) %100,0.8963008562314623,36.59845980000682,35.64747489988804,1.75390625,GradientBoosting|MLP|LightGBM|LogisticRegression
+cirrhosis,3,Tam tarama (12),0.6736085242441175,89.4375,74.6530721000745,1.359375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,3,Scout %25 (12),0.6773504273504273,66.453125,54.742027599946596,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,3,El ile portföy %25,0.7121083406040013,30.84375,30.180338199890684,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,3,El ile portföy %100,0.7123313713859865,37.875,35.28183870000066,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,3,Meta (OpenML) %25,0.7121083406040013,19.12472439999692,17.02496519993292,1.0078125,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+cirrhosis,3,Meta (OpenML) %100,0.6736085242441175,24.99972439999692,23.07592819997808,1.359375,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+early_diabetes,3,Tam tarama (12),0.9200435729847495,72.46875,57.64793669991195,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,3,Scout %25 (12),0.9200435729847495,66.59375,52.11405920004472,0.50390625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,3,El ile portföy %25,0.9200435729847495,25.984375,25.710875000047963,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,3,El ile portföy %100,0.9200435729847495,27.609375,26.547622299927752,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,3,Meta (OpenML) %25,0.8989042948308278,15.609005399979651,13.126119500084314,0.19140625,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+early_diabetes,3,Meta (OpenML) %100,0.8989042948308278,15.093380399979651,13.445534099941142,1.0234375,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+glioma_grading,3,Tam tarama (12),0.8697235023041475,80.453125,65.36460320011247,6.62890625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,3,Scout %25 (12),0.8697235023041475,54.671875,45.03663569991477,1.58984375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,3,El ile portföy %25,0.8697235023041475,25.140625,24.14580419997219,1.58984375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,3,El ile portföy %100,0.8697235023041475,33.609375,27.92681590007851,6.62890625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,3,Meta (OpenML) %25,0.8697235023041475,10.45687579998048,8.776866199972574,1.05078125,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+glioma_grading,3,Meta (OpenML) %100,0.8697235023041475,12.17562579998048,10.320392700086813,1.015625,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+haberman,3,Tam tarama (12),0.7531034482758621,36.921875,34.832480400044005,1.02734375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,3,Scout %25 (12),0.7032935145330561,32.84375,30.56212520005647,1.16796875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,3,El ile portföy %25,0.7151193633952255,18.859375,18.51557150000008,1.16796875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,3,El ile portföy %100,0.7627764310097462,22.34375,21.42116889997851,0.66796875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,3,Meta (OpenML) %25,0.7032935145330561,7.371426700032316,5.380398800014518,1.02734375,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+haberman,3,Meta (OpenML) %100,0.7627764310097462,6.965176700032316,5.614974900090601,1.02734375,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+hcv_egypt,3,Tam tarama (12),0.2706392920209916,169.484375,143.3430347001413,25.078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,3,Scout %25 (12),0.22385805114083304,84.40625,72.53989369986812,20.4921875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,3,El ile portföy %25,0.23810035495982423,42.375,37.80759520002175,20.4921875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,3,El ile portföy %100,0.24193420194475454,80.3125,60.680355000076815,25.078125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,3,Meta (OpenML) %25,0.24193420194475454,28.03316199994879,26.082220299867913,1.68359375,XGBoost|MLP|LightGBM|LogisticRegression
+hcv_egypt,3,Meta (OpenML) %100,0.24193420194475454,65.56441199994879,63.69578100001672,9.18359375,XGBoost|MLP|LightGBM|LogisticRegression
+maternal_health,3,Tam tarama (12),0.6317986501063516,51.84375,48.909150100138504,4.03515625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,3,Scout %25 (12),0.6157322999428263,41.40625,39.3856810000143,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,3,El ile portföy %25,0.6018590488102684,25.71875,25.109711899945978,2.0859375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,3,El ile portföy %100,0.6158155569920275,27.875,25.973001599952113,4.03515625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,3,Meta (OpenML) %25,0.6158155569920275,15.31026140000904,15.311908400035463,1.0234375,GradientBoosting|MLP|LightGBM|LogisticRegression
+maternal_health,3,Meta (OpenML) %100,0.6428571428571429,23.63838640000904,23.60062509996351,1.29296875,GradientBoosting|MLP|LightGBM|LogisticRegression
+mi_complications,3,Tam tarama (12),0.7403623040911865,182.390625,132.9154675999307,8.44140625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,3,Scout %25 (12),0.7403623040911865,102.15625,77.61908260011114,5.70703125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,3,El ile portföy %25,0.7403623040911865,38.515625,33.21352620003745,11.265625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,3,El ile portföy %100,0.7403623040911865,63.4375,43.30535159993451,8.44140625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,3,Meta (OpenML) %25,0.7403623040911865,25.40414229995804,20.59086420002859,5.70703125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+mi_complications,3,Meta (OpenML) %100,0.7403623040911865,35.48226729995804,29.079767099989112,2.76171875,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+retinopathy,3,Tam tarama (12),0.7000739602890141,106.171875,84.46954679989722,3.2265625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,3,Scout %25 (12),0.7000739602890141,58.5,49.176842999935616,1.3515625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,3,El ile portföy %25,0.692317870279711,25.953125,22.962706799968146,3.0234375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,3,El ile portföy %100,0.692317870279711,47.0,32.11546179995639,3.0234375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,3,Meta (OpenML) %25,0.7000739602890141,20.917670299997553,20.932293899997603,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+retinopathy,3,Meta (OpenML) %100,0.7000739602890141,43.76142029999755,43.99083999998402,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+thoracic_surgery,3,Tam tarama (12),0.7772721682449883,84.859375,68.44853760005208,2.1171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,3,Scout %25 (12),0.8004082137555666,68.046875,53.46667749987682,1.453125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,3,El ile portföy %25,0.7939310102540456,26.0625,25.652187799918465,1.453125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,3,El ile portföy %100,0.7997973657548125,30.046875,28.06450889998814,2.1171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,3,Meta (OpenML) %25,0.8004082137555666,15.087572000047658,13.08103179995669,1.015625,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+thoracic_surgery,3,Meta (OpenML) %100,0.8004082137555666,16.400072000047658,14.658189200039487,0.55078125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+vertebral_column,3,Tam tarama (12),0.8754704872802194,45.640625,43.85677280003438,1.01953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,3,Scout %25 (12),0.8829707426856714,38.6875,36.59546229982516,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,3,El ile portföy %25,0.8754704872802194,23.421875,23.01790379988961,0.51953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,3,El ile portföy %100,0.8754704872802194,26.9375,25.739895800012164,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,3,Meta (OpenML) %25,0.8534532890910956,13.194872299965937,13.174448299861979,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+vertebral_column,3,Meta (OpenML) %100,0.8754704872802194,18.710497299965937,18.74898159992881,1.01953125,GradientBoosting|MLP|LightGBM|LogisticRegression
+aids_actg175,4,Tam tarama (12),0.7508056220161105,155.296875,126.4137263999437,20.53515625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,4,Scout %25 (12),0.6984748440161324,76.0,63.9857267998741,1.08203125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+aids_actg175,4,El ile portföy %25,0.7051027712813817,32.15625,27.516054500010796,0.5546875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,4,El ile portföy %100,0.7051027712813817,58.0,36.510153600014746,26.35546875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+aids_actg175,4,Meta (OpenML) %25,0.6984748440161324,13.824111099995207,11.576291099947412,1.08203125,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+aids_actg175,4,Meta (OpenML) %100,0.6984748440161324,20.636611099995207,18.172481100074947,3.9609375,LightGBM|GradientBoosting|XGBoost|LogisticRegression
+appendicitis,4,Tam tarama (12),0.9489433643279798,169.90625,133.7236939999275,3.46875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,4,Scout %25 (12),0.9297291220661409,119.015625,97.5702789000934,1.046875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+appendicitis,4,El ile portföy %25,0.9489433643279798,42.5625,40.58742090006126,0.72265625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,4,El ile portföy %100,0.9489433643279798,54.65625,48.89938349998556,3.46875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+appendicitis,4,Meta (OpenML) %25,0.9489433643279798,33.849104100023396,29.404803200042807,1.046875,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+appendicitis,4,Meta (OpenML) %100,0.9489433643279798,46.817854100023396,39.48230199998943,3.2734375,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+bone_marrow,4,Tam tarama (12),0.5265942634363686,53.671875,42.015784799994435,1.01171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,4,Scout %25 (12),0.46147978642257814,45.5,37.01266210002359,0.51171875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+bone_marrow,4,El ile portföy %25,0.46147978642257814,21.8125,21.55755309993401,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,4,El ile portföy %100,0.5265942634363686,23.984375,22.371665599988773,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+bone_marrow,4,Meta (OpenML) %25,0.46147978642257814,9.700619400013238,9.660996600054204,0.01953125,GradientBoosting|LightGBM|MLP|LogisticRegression
+bone_marrow,4,Meta (OpenML) %100,0.5378615283623587,13.638119400013238,13.68195390002802,1.01171875,GradientBoosting|LightGBM|MLP|LogisticRegression
+breast_coimbra,4,Tam tarama (12),0.75,37.6875,36.08126230002381,0.49609375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,4,Scout %25 (12),0.7464285714285713,33.0,31.77072890009731,0.48828125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+breast_coimbra,4,El ile portföy %25,0.7464285714285713,19.15625,19.175818499934394,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,4,El ile portföy %100,0.75,22.5,21.969670600024983,0.49609375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+breast_coimbra,4,Meta (OpenML) %25,0.70679012345679,9.407943700032774,7.979471700033173,0.1953125,LightGBM|MLP|XGBoost|LogisticRegression
+breast_coimbra,4,Meta (OpenML) %100,0.75,10.470443700032774,9.36776400002418,0.203125,LightGBM|MLP|XGBoost|LogisticRegression
+cervical_cancer,4,Tam tarama (12),0.9023192006080718,85.609375,71.01006219990086,3.8125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,4,Scout %25 (12),0.9023192006080718,54.46875,44.81197879993124,1.3984375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cervical_cancer,4,El ile portföy %25,0.923759623609923,23.15625,22.270738600054756,0.9609375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,4,El ile portföy %100,0.912254570657391,34.984375,28.985133400012273,3.8125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cervical_cancer,4,Meta (OpenML) %25,0.923759623609923,17.68427490000613,17.27344030002132,1.22265625,GradientBoosting|LightGBM|MLP|LogisticRegression
+cervical_cancer,4,Meta (OpenML) %100,0.923759623609923,37.15302490000613,36.67581570002949,1.2890625,GradientBoosting|LightGBM|MLP|LogisticRegression
+cirrhosis,4,Tam tarama (12),0.723109517601043,89.28125,74.63387720001629,1.21484375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,4,Scout %25 (12),0.6914381914381914,65.125,53.50058179983171,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+cirrhosis,4,El ile portföy %25,0.6574722049890606,30.046875,29.400854599894956,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,4,El ile portföy %100,0.723109517601043,38.0625,35.5770650000195,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+cirrhosis,4,Meta (OpenML) %25,0.6574722049890606,18.608222700015176,16.961600699927658,1.09375,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+cirrhosis,4,Meta (OpenML) %100,0.699067112225007,26.280097700015176,24.504421500081662,1.21484375,GradientBoosting|XGBoost|LightGBM|LogisticRegression
+early_diabetes,4,Tam tarama (12),0.8655545800409716,72.890625,58.05178989988053,1.0078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,4,Scout %25 (12),0.8655545800409716,63.984375,50.58663520013215,1.015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+early_diabetes,4,El ile portföy %25,0.8655545800409716,25.828125,25.76429290010128,0.51171875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,4,El ile portföy %100,0.8655545800409716,27.828125,27.14117429999169,0.5,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+early_diabetes,4,Meta (OpenML) %25,0.845444059976932,14.52622820000397,13.250970300112385,1.015625,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+early_diabetes,4,Meta (OpenML) %100,0.902735797876463,16.52622820000397,14.586019299982581,1.0078125,XGBoost|GradientBoosting|LightGBM|LogisticRegression
+glioma_grading,4,Tam tarama (12),0.893410138248848,80.703125,66.69042550009908,7.75,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,4,Scout %25 (12),0.893410138248848,51.40625,42.37559189996682,1.015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+glioma_grading,4,El ile portföy %25,0.893410138248848,23.421875,21.96269299997948,0.97265625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,4,El ile portföy %100,0.893410138248848,32.796875,27.85750410007313,7.75,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+glioma_grading,4,Meta (OpenML) %25,0.893410138248848,9.563249700004235,8.538672099995892,1.015625,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+glioma_grading,4,Meta (OpenML) %100,0.893410138248848,14.750749700004235,12.697161700052675,1.0234375,XGBoost|LightGBM|GradientBoosting|LogisticRegression
+haberman,4,Tam tarama (12),0.7681331747919143,36.109375,34.075585199927446,4.28515625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,4,Scout %25 (12),0.7301356840376805,31.5,30.124496600066777,1.0234375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+haberman,4,El ile portföy %25,0.7681331747919143,18.265625,18.22673270001542,1.01953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,4,El ile portföy %100,0.7681331747919143,20.609375,19.811404299980495,4.28515625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+haberman,4,Meta (OpenML) %25,0.7681331747919143,6.601046500029042,5.333551400108263,1.0234375,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+haberman,4,Meta (OpenML) %100,0.7681331747919143,7.179171500029042,5.871280800027307,1.015625,LightGBM|XGBoost|GradientBoosting|LogisticRegression
+hcv_egypt,4,Tam tarama (12),0.2648093920339306,168.859375,141.86177430016687,24.6953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,4,Scout %25 (12),0.22816293030217735,85.671875,73.88350619986886,9.5859375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+hcv_egypt,4,El ile portföy %25,0.24709176455360254,45.75,39.88768849987537,15.796875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,4,El ile portföy %100,0.23127434266372657,77.9375,59.460223100031726,24.6953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+hcv_egypt,4,Meta (OpenML) %25,0.22948342753561363,28.486411299963947,26.340963499911595,9.5859375,XGBoost|MLP|LightGBM|LogisticRegression
+hcv_egypt,4,Meta (OpenML) %100,0.23127434266372657,67.09578629996395,63.56107609998435,11.73828125,XGBoost|MLP|LightGBM|LogisticRegression
+maternal_health,4,Tam tarama (12),0.6674508026842776,51.671875,48.83895180001855,2.046875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,4,Scout %25 (12),0.6429487179487179,40.390625,38.02461760008009,1.671875,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+maternal_health,4,El ile portföy %25,0.6429487179487179,24.796875,23.976995099976193,1.671875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,4,El ile portföy %100,0.7034053417032139,27.4375,25.56434150005225,2.046875,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+maternal_health,4,Meta (OpenML) %25,0.6656203126411855,14.555037999991328,14.623639400058892,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+maternal_health,4,Meta (OpenML) %100,0.7034053417032139,23.367537999991328,23.498089100059588,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+mi_complications,4,Tam tarama (12),0.7418210622490576,185.015625,134.34596739994595,11.22265625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,4,Scout %25 (12),0.7486624649859944,100.390625,76.61412759998348,3.30078125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+mi_complications,4,El ile portföy %25,0.7533228784471534,36.578125,32.52748370001791,2.3203125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,4,El ile portföy %100,0.7533228784471534,67.796875,45.61565019993577,11.22265625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+mi_complications,4,Meta (OpenML) %25,0.7486624649859944,24.553133499983232,20.133855199906975,3.30078125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+mi_complications,4,Meta (OpenML) %100,0.7418210622490576,35.03750849998323,28.822108199994545,3.30078125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+retinopathy,4,Tam tarama (12),0.7088774041445368,101.390625,82.8142341998755,4.58203125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,4,Scout %25 (12),0.7052192284489286,58.109375,48.11861170013435,5.6953125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+retinopathy,4,El ile portföy %25,0.7052192284489286,26.453125,23.51023499999428,2.5390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,4,El ile portföy %100,0.7052192284489286,41.96875,30.775678499951027,2.5390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+retinopathy,4,Meta (OpenML) %25,0.7052192284489286,20.89668319997145,20.966686700005084,1.1015625,GradientBoosting|MLP|LightGBM|LogisticRegression
+retinopathy,4,Meta (OpenML) %100,0.7088774041445368,44.36543319997145,44.38855379994493,1.0078125,GradientBoosting|MLP|LightGBM|LogisticRegression
+thoracic_surgery,4,Tam tarama (12),0.7718951014349332,85.234375,68.14139569998952,1.59375,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,4,Scout %25 (12),0.7927973839554934,66.5,52.41095989989117,0.48828125,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+thoracic_surgery,4,El ile portföy %25,0.7772721682449883,26.21875,25.568979299918283,0.50390625,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,4,El ile portföy %100,0.7772721682449883,30.171875,27.959607899945695,1.59375,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+thoracic_surgery,4,Meta (OpenML) %25,0.7927973839554934,14.33356450003339,12.164679100038484,0.21484375,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+thoracic_surgery,4,Meta (OpenML) %100,0.7609511889862328,16.92731450003339,14.797069500084035,1.0078125,GradientBoosting|LightGBM|XGBoost|LogisticRegression
+vertebral_column,4,Tam tarama (12),0.8728157463094588,47.3125,44.24950190004893,1.015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,4,Scout %25 (12),0.8489000101903328,38.359375,37.2633154001669,1.015625,XGBoost|LightGBM|LogisticRegression|SVM|KNN|DecisionTree|RandomForest|ExtraTrees|GradientBoosting|AdaBoost|GaussianNB|MLP
+vertebral_column,4,El ile portföy %25,0.8728157463094588,23.71875,23.452080200018827,0.51953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,4,El ile portföy %100,0.8728157463094588,26.984375,25.900277400040068,0.51953125,LogisticRegression|RandomForest|ExtraTrees|GradientBoosting
+vertebral_column,4,Meta (OpenML) %25,0.8728157463094588,14.067801799974404,14.044089700037148,1.015625,GradientBoosting|MLP|LightGBM|LogisticRegression
+vertebral_column,4,Meta (OpenML) %100,0.8728157463094588,19.270926799974404,19.251555200025905,1.015625,GradientBoosting|MLP|LightGBM|LogisticRegression

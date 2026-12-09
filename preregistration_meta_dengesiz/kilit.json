@@ -1,0 +1,167 @@
+{
+  "created_utc": "2026-11-19T18:34:04+00:00",
+  "hypotheses": {
+    "H31": [
+      "birincil",
+      "Meta-B önerisi (OpenML + büyük klinik deneyim, 4 aday) %25 alt örneklemle seçim ve değerlendirme macro F1 ile yapıldığında, 12 modelli tam taramadan δ = 0.01 sınırında aşağı kalmaz (tek yönlü %95 bootstrap üst sınırı ≤ δ ve tek yönlü Wilcoxon, kayıp − δ < 0)."
+    ],
+    "H32": [
+      "birincil",
+      "Macro F1'de Meta-B %25, el ile portföy %25'ten (LR, RF, ET, GB) yüksek skorlu model seçer (fark = Meta-B − el ile, tek yönlü Wilcoxon ve ortalama farkın tek yönlü %95 bootstrap alt sınırı > 0)."
+    ],
+    "H33": [
+      "birincil",
+      "Meta-B %25'in seçim aşaması CPU süresi tam taramadan en az 2 kat düşüktür (tek yönlü Wilcoxon, log(CPU_tam / CPU_meta) − log 2 > 0)."
+    ],
+    "H34": [
+      "ikincil",
+      "Meta-A önerisi (yalnız OpenML deneyimi) %25 macro F1'de tam taramadan δ = 0.01 sınırında aşağı kalmaz."
+    ],
+    "H35": [
+      "ikincil",
+      "Meta-B %25 weighted F1'de tam taramadan δ = 0.01 sınırında aşağı kalmaz."
+    ]
+  },
+  "families": {
+    "birincil": [
+      "H31",
+      "H32",
+      "H33"
+    ],
+    "ikincil": [
+      "H34",
+      "H35"
+    ]
+  },
+  "analysis_plan": {
+    "soru": "Veri profiline göre aday öneren meta-öğrenme, büyük ve dengesiz klinik veride sabit dar portföyün macro F1 kaybını giderip tam taramaya yakın doğruluğu daha düşük maliyetle sağlar mı?",
+    "veri kümeleri": "Ön kayıtta listelenen 7 birincil aday. Kopyalar çıkarıldıktan sonra ≥ 5000 tekil satır, azınlık sınıf ≥ 100 kayıt ve oranı ≤ %20, ana 19 / bağımsız 15 / OpenML / Bölüm 4.17 kaynaklarıyla aynı aileden olmayan ve satır örtüşmesi ≤ %20. Uygun birincil aday 6'dan azsa yedek eklenir.",
+    "hazırlık": "hazirla_meta_dengesiz.py içindeki önceden yazılmış dönüşümler. intake adımı benchmark.buyuk_veri ile aynıdır: hedef eksikleri ve kopyalar çıkarılır, 30000 satırdan büyük veride hedefe göre tabakalı sabit örneklem (tohum 2026) alınır.",
+    "protokol": "benchmark.run: 3 tohum (0, 1, 2), %80/%20 dış bölme, 5 × 1 tabakalı CV, 12 model, Scout %15–%30. Bölüm 4.17 ile aynıdır.",
+    "meta önerisi": "eautomllite.meta.recommend, temel profil, ilk 3 + keşif adayı (4 aday), hedef veri kümesi ve aynı ailedekiler deneyimden çıkarılır. Meta-A deneyimi: OpenML 52 görev. Meta-B deneyimi: OpenML + Bölüm 4.17'nin 6 veri kümesi (tohum 0). Deneyim tabanları kilitte parmak iziyle dondurulur. Öneri süresi CPU'ya eklenir.",
+    "metrikler": "Birincil: macro F1 (seçim, deneyim ve değerlendirme). İkincil: weighted F1. Betimsel: dengeli doğruluk.",
+    "karar kuralı": "Aşağı kalmama: üst sınır ≤ δ ve Holm düzeltmeli Wilcoxon p < 0.05. Üstünlük (H32): Holm düzeltmeli Wilcoxon p < 0.05 ve bootstrap alt sınırı > 0. Birim veri kümesidir (tohumlar önce ortalanır). B = 10000, tohum 2026.",
+    "aileler": "Birincil H31–H33 ve ikincil H34–H35 ayrı Holm ile düzeltilir.",
+    "betimsel": "Meta önerilerinde portföy dışı model oranı (DT, MLP, SVM, KNN, NB, AdaBoost, XGBoost, LightGBM), Hit@2, veri kümesi bazında tablolar ve klinik ölçütler (klinik adımı): pozitif sınıf duyarlılığı, özgüllük, PR-AUC, Brier skoru, kalibrasyon eğimi ve büyük ölçekte kalibrasyon farkı. Pozitif sınıf azınlık sınıfıdır.",
+    "keşifsel": "Bölüm 4.17'nin koşularında aynı koşullar (Meta-B'de hedef veri kümesi deneyimden çıkarılarak) hesaplanır. Sonuçlar önceden görüldüğü için bu analiz doğrulayıcı değildir.",
+    "raporlama": "Sonuçlar desteklensin ya da desteklenmesin bu plana göre raporlanır. Her sapma gerekçesiyle belirtilir."
+  },
+  "candidates": [
+    {
+      "ad": "sepsis_a",
+      "rol": "birincil",
+      "kaynak": "PhysioNet/CinC Challenge 2019, eğitim seti A (Reyna vd., 2020)",
+      "gorev": "Yoğun bakımda sepsis gelişimi (ilk 6 saat)"
+    },
+    {
+      "ad": "sepsis_b",
+      "rol": "birincil",
+      "kaynak": "PhysioNet/CinC Challenge 2019, eğitim seti B (ayrı hastane sistemi)",
+      "gorev": "Yoğun bakımda sepsis gelişimi (ilk 6 saat)"
+    },
+    {
+      "ad": "nhanes_diyabet",
+      "rol": "birincil",
+      "kaynak": "NHANES 2017–Mart 2020 pandemi öncesi (CDC/NCHS)",
+      "gorev": "Erişkinlerde diyabet (tanı ya da HbA1c ≥ %6.5)"
+    },
+    {
+      "ad": "cin_diyabet",
+      "rol": "birincil",
+      "kaynak": "Dryad doi:10.5061/dryad.ft8750v (Chen vd., 2018)",
+      "gorev": "Sağlık taraması kohortunda izlemde diyabet"
+    },
+    {
+      "ad": "hcpa_postop",
+      "rol": "birincil",
+      "kaynak": "Zenodo 19091303 (Hospital de Clínicas de Porto Alegre)",
+      "gorev": "Cerrahide hastane içi 30 günlük ölüm"
+    },
+    {
+      "ad": "sparcs_ny",
+      "rol": "birincil",
+      "kaynak": "New York SPARCS de-identified inpatient discharges 2019",
+      "gorev": "Yatışta hastanede ölüm"
+    },
+    {
+      "ad": "sivep_srag",
+      "rol": "birincil",
+      "kaynak": "Brezilya OpenDataSUS SIVEP-Gripe 2023",
+      "gorev": "Hastaneye yatırılan SRAG olgularında ölüm"
+    },
+    {
+      "ad": "cerner_sepsis",
+      "rol": "yedek-1",
+      "kaynak": "Zenodo 5001844 (Amland & Sutariya, 2019)",
+      "gorev": "Sepsis gözetimi kohortunda ölüm"
+    }
+  ],
+  "excluded": [
+    {
+      "veri": "Bölüm 4.17'nin veri kümeleri ve yedekleri",
+      "neden": "Sonuçları görüldü. Yalnızca Meta-B deneyim tabanında ve keşifsel analizde kullanılır."
+    },
+    {
+      "veri": "NAGALA (Okamura vd., 2019, Dryad doi:10.5061/dryad.8q0p192)",
+      "neden": "Veri seti 15 Kasım 2026'da yazarların isteğiyle geri çekilmiş."
+    },
+    {
+      "veri": "MIMIC-IV ve eICU türevi CHF verisi (Dryad doi:10.5061/dryad.tx95x6b18)",
+      "neden": "eICU, WiDS 2020 (GOSSIS) ile aynı kaynak ailesinden."
+    },
+    {
+      "veri": "MIMIC-III kalp yetmezliği (Dryad doi:10.5061/dryad.0p2ngf1zd)",
+      "neden": "1.177 hasta, boyut ölçütünün altında."
+    },
+    {
+      "veri": "BRFSS 2015 Heart Disease Health Indicators",
+      "neden": "Bölüm 4.17'deki BRFSS 2014 ile aynı anket ailesi."
+    },
+    {
+      "veri": "Kaggle Stroke Prediction ve Diabetes Prediction",
+      "neden": "Kaynağı doğrulanamadı, sentetik olabilir."
+    }
+  ],
+  "experience": {
+    "openml": {
+      "path": "openml_results/raw_f1_weighted",
+      "sha256": "2c6d7ee17658ce2933ed4ddc3438eb6f691a63632ff5c7aada0f1c0bc8eb9dcb",
+      "files": 52
+    },
+    "buyuk_klinik": {
+      "path": "buyuk_results/raw_f1_weighted",
+      "sha256": "b8b002f0450bccd8d855fc2b4ffaa98f47bd9cecc8fb43bd3d40a230a4f1774b",
+      "files": 18
+    }
+  },
+  "constants": {
+    "delta": 0.01,
+    "alpha": 0.05,
+    "speedup": 2.0,
+    "percent": 25,
+    "min_rows": 5000,
+    "min_minority": 100,
+    "max_minority_share": 0.2,
+    "min_datasets": 6,
+    "max_rows": 30000,
+    "cap_seed": 2026
+  },
+  "code_sha256": {
+    "benchmark/confirm.py": "262749dfe65198a769354f69580c6fe1c02f9990bedce5bff6688f6a352508df",
+    "benchmark/meta_eval.py": "c7112c0b5c6ae1907fed79a87ec866a09b1158a7d24865ab64b4e6b19a5266c0",
+    "benchmark/portfolio.py": "53671cab77776917a4037d915c68d210efe219a8c25d85a4aaadfa299a16adbe",
+    "benchmark/analyze.py": "c03abc3d85829e9aab9498df47e3be7626addb44d566f5147fb5f7973bc5980a",
+    "benchmark/tables.py": "83b3ec21a932cb766e2d20abd118cdd62de190c40f50445770b72267491b2d81",
+    "benchmark/run.py": "39050973e2d8d71396469ff2b4a001c67343d52d8bdef4504e0194ae6a67ca77",
+    "eautomllite/meta.py": "be135c21fb70c54b8979a39876a6795fb0d7bead6176da98e3a674a080d70efe",
+    "eautomllite/data.py": "61114fac68d4e53cd92c99c1daca53cc51647391db59bae8142e417bcd8c7c82",
+    "eautomllite/evaluation.py": "fb6c08257fed71c51c35006a76da2547744b242f252eed6a44a73bdd226de9bf",
+    "eautomllite/models.py": "14e1600402942fd709c1838e99e65fde4389c424a7180802e14f9468a115dc78",
+    "eautomllite/preprocessing.py": "ccaf03c95e8062cffc9105569a38186dc6b294ebc14df9b3fdf0a02a07cfe316",
+    "eautomllite/config.py": "d8a550a0407ca6e272b7ad6599411ab1576d43b1e94517868675f284b2f16c5d",
+    "benchmark/meta_dengesiz.py": "991063847aa3e6d1425d5c481397d092bf8b3d2a2f74179e80e224e9dde4222c",
+    "hazirla_meta_dengesiz.py": "a8bdbed7c7692c105e84a7a3d9342bdb3634033074d762bf5917926a81cb8bb9",
+    "benchmark/buyuk_veri.py": "9c605b07cf5cb2ab2bde12cd9e9d2edf0fff5ea06c19926fd1845663cafe2a4d"
+  },
+  "python": "3.12.6"
+}

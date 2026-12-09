@@ -1,0 +1,173 @@
+{
+  "created_utc": "2026-11-19T18:34:02+00:00",
+  "hypotheses": {
+    "H24": [
+      "birincil",
+      "Hindistan kohortunda, sınıf başına K = 5 etiketli hastayla, FOMAML başlangıcının macro F1 değeri yalnızca destek verisiyle eğitilen lojistik regresyonunkinden yüksektir (birim: tekrar)."
+    ],
+    "H25": [
+      "birincil",
+      "WiDS 2020 hastanelerinde, K = 5'te FOMAML başlangıcının macro F1 değeri yalnızca destek verisiyle eğitilen lojistik regresyonunkinden yüksektir (birim: hastane)."
+    ],
+    "H26": [
+      "birincil",
+      "WiDS 2020 hastanelerinde, K = 5'te FOMAML başlangıcının macro F1 değeri, aynı kaynaklarla havuzlanmış ön eğitim ve aynı ince ayarla elde edilenden yüksektir (birim: hastane)."
+    ],
+    "H27": [
+      "ikincil",
+      "Hindistan kohortunda, K = 5'te FOMAML, havuzlanmış ön eğitimden yüksek macro F1 verir (birim: tekrar)."
+    ],
+    "H28": [
+      "ikincil",
+      "WiDS 2020 hastanelerinde FOMAML'ın lojistik regresyona üstünlüğü K arttıkça azalır: (FOMAML − LR)_K=5 − (FOMAML − LR)_K=20 > 0 (birim: hastane)."
+    ],
+    "H29": [
+      "ikincil",
+      "İran kohortunda (kısmi şema), K = 5'te FOMAML, yalnızca destek verisiyle eğitilen lojistik regresyondan yüksek macro F1 verir (birim: tekrar)."
+    ],
+    "H30": [
+      "ikincil",
+      "WiDS 2020 hastanelerinde, K = 5'te tüm kaynak hastanelerle meta-eğitilen FOMAML, rastgele seçilen 3 kaynak hastaneyle meta-eğitilen FOMAML'dan yüksek macro F1 verir (kaynak merkez sayısının etkisi, birim: hastane)."
+    ]
+  },
+  "families": {
+    "birincil": [
+      "H24",
+      "H25",
+      "H26"
+    ],
+    "ikincil": [
+      "H27",
+      "H28",
+      "H29",
+      "H30"
+    ]
+  },
+  "analysis_plan": {
+    "soru": "Ortak şemalı merkezlerden öğrenilen meta başlangıç, yeni bir merkezde çok az etiketli hastayla yalnızca o merkezin verisiyle kurulan modelden ve sıradan aktarımdan (havuzlanmış ön eğitim) daha iyi sonuç verir mi?",
+    "hiperparametreler": "Bölüm 4.16 ile aynıdır ve değiştirilmez (kilit.json içinde). Ayar yapılmaz.",
+    "protokol": "Birini-dışarıda-bırak: hedef merkez meta-eğitimde görülmez. Hedefte sınıf başına K ∈ [2, 5, 10, 20, 30] destek örneği, kalan hastalar test kümesidir. Eksik değer doldurma ve ölçekleme yalnızca destek örnekleriyle yapılır. Tekrar: kalp hedeflerinde 50, WiDS hastanelerinde 10.",
+    "yöntemler": "Reptile, FOMAML, MAML, Havuzlanmış ön eğitim, Rastgele başlangıç (15 adım), Rastgele başlangıç (200 adım), Lojistik regresyon (yalnız destek), Rastgele orman (yalnız destek). Birincil yöntem FOMAML'dır (Bölüm 4.16'da MAML ile aynı başarım, daha düşük maliyet).",
+    "havuzlanmış ön eğitim": "Meta-eğitimle aynı toplam gradyan adımı (iterasyon × 2 görev × iç adım), sınıf dengeli mini yığınlarla (her sınıftan batch/2 örnek). Ardından hedefte meta başlangıçlarla aynı ince ayar.",
+    "kalp ailesi": "Kaynaklar UCI'ın dört merkezidir. Hindistan kohortu tam şemayla (11 öznitelik), İran kohortu önceden yazılmış eşlemeyle kısmi şemayla değerlendirilir. Kısmi şemada kaynaklar da aynı alt şemaya indirilir ve meta-eğitim bu alt şemayla yapılır.",
+    "wids ailesi": "Her hastane bir merkezdir. Hedef: ≥ 300 kayıt ve ≥ 40 ölüm. Kaynak: hedef dışındaki ≥ 30 ölümlü hastaneler. Uygun hedef hastane sayısı 10'dan azsa H25, H26 ve H28 sınanamadı olarak raporlanır.",
+    "uygunluk": "Kalp hedefi: ≥ 100 satır, her sınıfta ≥ 30 hasta, UCI kaynaklarıyla satır örtüşmesi ≤ %20. Kısmi şemada en az 6 öznitelik eşlenmelidir.",
+    "birincil ölçüt": "Pozitif sınıfı hastalık veya ölüm olan ikili hedefte dış test macro F1.",
+    "karar kuralı": "Fark d = FOMAML − referans (H28'de K = 5 ve K = 20 farklarının farkı). Bir hipotez, birim düzeyindeki d değerlerinin tek yönlü Wilcoxon testi (alternatif: büyüktür, zsplit) aile içinde Holm düzeltmesinden sonra p < 0.05 verdiğinde ve ortalama d'nin tek yönlü %95 bootstrap alt sınırı > 0 olduğunda desteklenir (B = 10000, tohum 2026).",
+    "aileler": "Birincil: H24, H25, H26. İkincil: H27, H28, H29, H30. Holm düzeltmesi aile içinde ayrı uygulanır.",
+    "K eğrisi": "K ∈ [2, 5, 10, 20, 30]. Yarar sınırı K* (betimsel): FOMAML − LR farkının birim düzeyindeki ortalamasının tek yönlü %95 bootstrap alt sınırının K = 5'ten bu K'ya kadar bütün değerlerde 0'ın üzerinde kaldığı en büyük K (K = 2 ayrıca raporlanır). Aynı tanım havuzlanmış ön eğitim için de raporlanır.",
+    "kaynak merkez sayısı": "Her tekrarda FOMAML ayrıca rastgele seçilen m kaynak merkezle meta-eğitilir: kalpte m ∈ [2, 3] (tümü 4), WiDS'te m ∈ [3, 10, 30] (tümü uygun kaynak hastaneler). Alt küme her tekrarda tekrar tohumuyla çekilir. Betimsel olarak m ile macro F1 arasındaki Spearman korelasyonu ve K × m tablosu raporlanır.",
+    "betimsel": "Diğer yöntemler ve K değerleri, weighted F1, pozitif sınıf duyarlılığı, özgüllük, PR-AUC, Brier skoru, kalibrasyon eğimi ve büyük ölçekte kalibrasyon farkı (ortalama olasılık − gözlenen oran), meta-eğitim CPU süresi, hastane bazında sonuçlar.",
+    "sınırlılık": "Kalp ailesinde birim tekrardır, bu nedenle çıkarım o kohortun bölmeleri için geçerlidir. Kohortlar arası genelleme WiDS ailesinde hastane birimiyle sınanır.",
+    "önceki kullanım": "Hindistan kohortu ana deneyde (19 veri kümesi), WiDS 2020 büyük ölçekli doğrulamada model seçimi için kullanılmıştır. UCI'ın dört merkezi Bölüm 4.16'da kullanılmıştır. Bu çalışmanın sorusu (meta başlangıcın az etiketli uyarlamadaki etkisi) Hindistan, İran ve WiDS verilerinde hiç sınanmamıştır.",
+    "raporlama": "Sonuçlar desteklensin ya da desteklenmesin bu plana göre raporlanır. Her sapma gerekçesiyle belirtilir."
+  },
+  "candidates": [
+    {
+      "ad": "uci_dort_merkez",
+      "rol": "kalp kaynağı",
+      "kaynak": "UCI Heart Disease (Janosi vd., 1989): Cleveland, Macaristan, İsviçre, Long Beach VA",
+      "not": "Bölüm 4.16 ile aynı dört merkez. Statlog, Cleveland'ın alt kümesi olduğu için alınmaz."
+    },
+    {
+      "ad": "hindistan",
+      "rol": "kalp hedefi (birincil)",
+      "kaynak": "Mendeley Data, Doppala & Bhattacharyya (2021), doi:10.17632/dzz48mvjht.1",
+      "not": "Hindistan'da çok uzmanlıklı bir hastane, 1.000 hasta, UCI ile aynı 11 öznitelik (+ damar sayısı, kullanılmaz)."
+    },
+    {
+      "ad": "zalizadeh",
+      "rol": "kalp hedefi (ikincil, kısmi şema)",
+      "kaynak": "UCI 412, Alizadehsani vd. (2013), doi:10.24432/C5Q31T",
+      "not": "İran, 303 hasta, koroner arter hastalığı (anjiyografi). Önceden yazılmış eşlemeyle 7 ortak öznitelik."
+    },
+    {
+      "ad": "wids2020",
+      "rol": "yoğun bakım (hastane düzeyi)",
+      "kaynak": "PhysioNet WiDS Datathon 2020 (Lee vd., 2020), GOSSIS",
+      "not": "Hastane kimliği taşıyan çok merkezli yoğun bakım kayıtları, hastane içi ölüm, önceden sabitlenen 36 öznitelik."
+    }
+  ],
+  "excluded": [
+    {
+      "veri": "Statlog Heart (UCI 145)",
+      "neden": "Cleveland kayıtlarının yeniden işlenmiş alt kümesi."
+    },
+    {
+      "veri": "IEEE DataPort birleşik kalp veri kümesi (Siddhartha, 2020), Kaggle Heart Failure Prediction (918) ve Mendeley doi:10.17632/nt4y898vyh.1 (918 hasta)",
+      "neden": "Aynı beş UCI kaynağının birleştirilmiş kopyaları."
+    },
+    {
+      "veri": "FLamby Fed-Heart-Disease",
+      "neden": "Aynı dört UCI merkezi."
+    },
+    {
+      "veri": "Mendeley doi:10.17632/65gxgy2nmg.1 (Irak Kürdistanı, 1.319 hasta)",
+      "neden": "Farklı şema (troponin, CK-MB) ve farklı hedef (kalp krizi)."
+    },
+    {
+      "veri": "Mendeley doi:10.17632/xjhrfdzymx.3 (Özbekistan, 1.294 hasta)",
+      "neden": "12 sınıflı tanı hedefi, ortak şema yok."
+    },
+    {
+      "veri": "eICU-CRD Demo",
+      "neden": "Hastane başına kayıt sayısı hedef ölçütünü karşılamaz."
+    },
+    {
+      "veri": "PhysioNet 2019 sepsis",
+      "neden": "Yalnızca iki açık hastane, hedef merkez sayısı yetersiz."
+    }
+  ],
+  "constants": {
+    "alpha": 0.05,
+    "bootstrap": 10000,
+    "bootstrap_seed": 2026,
+    "shots": [
+      2,
+      5,
+      10,
+      20,
+      30
+    ],
+    "source_counts": {
+      "kalp": [
+        2,
+        3
+      ],
+      "wids": [
+        3,
+        10,
+        30
+      ]
+    },
+    "reps_heart": 50,
+    "reps_wids": 10,
+    "min_heart_rows": 100,
+    "min_heart_class": 30,
+    "max_overlap": 0.2,
+    "wids_target_rows": 300,
+    "wids_target_pos": 40,
+    "wids_source_pos": 30,
+    "wids_min_targets": 10,
+    "min_partial_features": 6,
+    "primary_method": "FOMAML",
+    "hp": {
+      "iterations": 300,
+      "inner_steps": 5,
+      "inner_lr": 0.02,
+      "outer_lr": 0.05,
+      "hidden": 16,
+      "support": 16,
+      "query": 8,
+      "adapt_steps": 15,
+      "batch": 32
+    }
+  },
+  "code_sha256": {
+    "benchmark/sinirsel_meta_onkayit.py": "2e1feeb15d573004715fa41cd61b16e0776701b25fd48aa57706f357c8de55f1",
+    "hazirla_sinirsel_meta.py": "dbaf14a6d5bb5e50c6d777df139a9a083c82bb65b6e7c352c468cc9e328da119",
+    "benchmark/neural_meta_case.py": "92b067c6e85b4823e2164edff7bc9046b4f35039c6287b41b5cb8d8763d5604e",
+    "eautomllite/neural_meta.py": "75e121d8d7c9b65bf10a67277da1d3abbdaa9a85b063587ec6662fbdc1b38202"
+  },
+  "python": "3.12.6"
+}

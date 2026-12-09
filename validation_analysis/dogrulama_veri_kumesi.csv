@@ -1,0 +1,91 @@
+condition,dataset,f1,cpu,wall,memory
+El ile portföy %100,aids_actg175,0.7039,50.3,32.6158,26.7742
+El ile portföy %100,appendicitis,0.9629,55.5562,49.5768,2.1203
+El ile portföy %100,bone_marrow,0.5149,24.2531,22.8958,0.5242
+El ile portföy %100,breast_coimbra,0.7494,21.2844,20.7559,0.4992
+El ile portföy %100,cervical_cancer,0.901,36.9312,31.1916,4.9523
+El ile portföy %100,cirrhosis,0.6871,39.4469,36.579,0.5031
+El ile portföy %100,early_diabetes,0.9058,28.0312,27.2075,0.5352
+El ile portföy %100,glioma_grading,0.8804,32.0406,26.8736,6.8625
+El ile portföy %100,haberman,0.7298,20.6969,19.8363,2.4141
+El ile portföy %100,hcv_egypt,0.2354,79.6906,60.6477,25.4078
+El ile portföy %100,maternal_health,0.6718,28.025,25.9124,3.2219
+El ile portföy %100,mi_complications,0.754,64.8281,43.5891,9.4844
+El ile portföy %100,retinopathy,0.7034,43.4781,30.9327,4.7523
+El ile portföy %100,thoracic_surgery,0.7834,31.1625,28.8742,2.0562
+El ile portföy %100,vertebral_column,0.8774,27.4062,26.3591,0.7773
+El ile portföy %25,aids_actg175,0.6957,29.6844,25.5227,17.907
+El ile portföy %25,appendicitis,0.9629,42.7219,40.9502,1.3133
+El ile portföy %25,bone_marrow,0.4917,22.3688,21.9018,0.5125
+El ile portföy %25,breast_coimbra,0.7552,20.0562,19.887,0.5
+El ile portföy %25,cervical_cancer,0.9054,31.0594,29.1402,2.3102
+El ile portföy %25,cirrhosis,0.6739,31.1094,30.331,0.543
+El ile portföy %25,early_diabetes,0.9058,26.0094,25.6604,0.5094
+El ile portföy %25,glioma_grading,0.8804,23.55,22.2867,1.8617
+El ile portföy %25,haberman,0.6935,18.6562,18.4344,1.0383
+El ile portföy %25,hcv_egypt,0.231,42.9406,38.2291,21.3773
+El ile portföy %25,maternal_health,0.6206,25.3438,24.6101,1.8008
+El ile portföy %25,mi_complications,0.754,37.8,32.9808,6.1992
+El ile portföy %25,retinopathy,0.7034,26.0031,23.2068,1.9555
+El ile portföy %25,thoracic_surgery,0.7826,26.3594,25.7362,1.1148
+El ile portföy %25,vertebral_column,0.8508,24.0312,23.6312,0.7375
+Meta (OpenML) %100,aids_actg175,0.6935,19.2202,16.8166,4.0453
+Meta (OpenML) %100,appendicitis,0.9552,46.3816,39.7705,3.7711
+Meta (OpenML) %100,bone_marrow,0.5476,13.3315,13.3535,1.018
+Meta (OpenML) %100,breast_coimbra,0.7064,10.3542,9.5811,0.6898
+Meta (OpenML) %100,cervical_cancer,0.9068,40.5721,39.4071,2.7258
+Meta (OpenML) %100,cirrhosis,0.6598,25.839,24.0334,3.6305
+Meta (OpenML) %100,early_diabetes,0.8944,15.9426,14.077,0.8555
+Meta (OpenML) %100,glioma_grading,0.8804,12.591,10.679,1.0164
+Meta (OpenML) %100,haberman,0.7298,6.7158,5.6022,1.0195
+Meta (OpenML) %100,hcv_egypt,0.2354,66.5331,64.4744,6.1523
+Meta (OpenML) %100,maternal_health,0.6772,23.5474,23.601,1.0664
+Meta (OpenML) %100,mi_complications,0.7442,35.585,29.1021,3.2922
+Meta (OpenML) %100,retinopathy,0.7132,44.2477,44.3282,0.9352
+Meta (OpenML) %100,thoracic_surgery,0.7888,17.0101,14.9508,0.5945
+Meta (OpenML) %100,vertebral_column,0.8774,19.1184,19.1659,1.018
+Meta (OpenML) %25,aids_actg175,0.7053,13.8046,11.6328,4.5852
+Meta (OpenML) %25,appendicitis,0.9577,34.041,29.5664,2.6898
+Meta (OpenML) %25,bone_marrow,0.5117,9.769,9.7638,0.0195
+Meta (OpenML) %25,breast_coimbra,0.732,8.9855,8.0483,0.2898
+Meta (OpenML) %25,cervical_cancer,0.9068,21.0658,20.6065,1.1367
+Meta (OpenML) %25,cirrhosis,0.669,19.1202,17.2397,1.1219
+Meta (OpenML) %25,early_diabetes,0.8894,15.102,13.0547,0.8555
+Meta (OpenML) %25,glioma_grading,0.8707,10.1628,8.4539,1.1766
+Meta (OpenML) %25,haberman,0.7179,6.794,5.3775,1.0164
+Meta (OpenML) %25,hcv_egypt,0.2296,28.3362,26.3898,3.4703
+Meta (OpenML) %25,maternal_health,0.6366,14.8286,14.8523,1.018
+Meta (OpenML) %25,mi_complications,0.7496,24.8975,20.3934,3.8812
+Meta (OpenML) %25,retinopathy,0.7049,20.5602,20.5782,1.1008
+Meta (OpenML) %25,thoracic_surgery,0.7952,14.5382,12.792,0.857
+Meta (OpenML) %25,vertebral_column,0.8692,13.8871,13.8773,1.0117
+Scout %25 (12),aids_actg175,0.7115,72.2594,60.8175,10.2141
+Scout %25 (12),appendicitis,0.95,118.6406,98.015,2.6875
+Scout %25 (12),bone_marrow,0.5067,47.4844,37.8302,0.5125
+Scout %25 (12),breast_coimbra,0.6964,33.5625,31.9472,0.6016
+Scout %25 (12),cervical_cancer,0.9031,68.5625,56.7491,1.3922
+Scout %25 (12),cirrhosis,0.6757,66.7875,54.8388,1.0539
+Scout %25 (12),early_diabetes,0.8991,65.75,51.3809,0.918
+Scout %25 (12),glioma_grading,0.8707,52.5125,42.8101,1.1602
+Scout %25 (12),haberman,0.6874,32.0125,30.4937,1.0445
+Scout %25 (12),hcv_egypt,0.2245,84.0594,72.5086,12.7742
+Scout %25 (12),maternal_health,0.6368,40.875,38.8391,1.3633
+Scout %25 (12),mi_complications,0.7496,100.575,76.8269,3.8812
+Scout %25 (12),retinopathy,0.7049,57.5844,48.5014,2.4555
+Scout %25 (12),thoracic_surgery,0.7818,67.6094,53.5312,1.2156
+Scout %25 (12),vertebral_column,0.8557,38.6531,37.0919,1.1195
+Tam tarama (12),aids_actg175,0.7271,139.6094,114.8608,23.7289
+Tam tarama (12),appendicitis,0.9552,171.5875,135.7544,3.8102
+Tam tarama (12),bone_marrow,0.5267,53.0469,42.5382,1.018
+Tam tarama (12),breast_coimbra,0.7073,36.4344,34.6283,0.8109
+Tam tarama (12),cervical_cancer,0.9002,93.9562,78.0633,6.0766
+Tam tarama (12),cirrhosis,0.6667,91.6875,76.5606,3.6305
+Tam tarama (12),early_diabetes,0.9058,72.9281,58.0184,0.9172
+Tam tarama (12),glioma_grading,0.8804,78.9438,64.6088,6.8625
+Tam tarama (12),haberman,0.7242,35.3938,33.5091,2.5938
+Tam tarama (12),hcv_egypt,0.2574,169.5281,143.2648,24.9297
+Tam tarama (12),maternal_health,0.6706,52.2344,48.9298,3.2219
+Tam tarama (12),mi_complications,0.7442,183.8219,133.4671,9.2
+Tam tarama (12),retinopathy,0.7132,102.1188,82.9842,4.4172
+Tam tarama (12),thoracic_surgery,0.7782,86.4,69.6094,2.0133
+Tam tarama (12),vertebral_column,0.8774,46.7375,44.5973,1.1305

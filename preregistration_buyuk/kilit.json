@@ -1,0 +1,120 @@
+{
+  "created_utc": "2026-11-17T16:19:08+00:00",
+  "hypotheses": {
+    "H19": [
+      "birincil",
+      "%25 Scout (12 model) ile yapılan seçim, 12 modelli tam veri taramasına weighted F1'de δ = 0.01 sınırında eşdeğerdir (tek yönlü %95 bootstrap üst sınırı ≤ δ ve tek yönlü Wilcoxon, kayıp − δ < 0)."
+    ],
+    "H20": [
+      "birincil",
+      "%25 Scout'un seçim aşaması CPU süresi tam taramadan en az 2 kat düşüktür (tek yönlü Wilcoxon, log(CPU_tam / CPU_scout) − log 2 > 0)."
+    ],
+    "H21": [
+      "birincil",
+      "Dört adaylı el ile portföyün (LR, RF, ET, GB) %25 alt örneklemde seçimi, tam taramaya weighted F1'de δ = 0.01 sınırında eşdeğerdir."
+    ],
+    "H22": [
+      "ikincil",
+      "Seçim ve değerlendirme macro F1 ile yapıldığında %25 Scout (12 model) tam taramaya δ = 0.01 sınırında eşdeğerdir."
+    ],
+    "H23": [
+      "ikincil",
+      "Seçim ve değerlendirme macro F1 ile yapıldığında el ile portföy %25 tam taramaya δ = 0.01 sınırında eşdeğerdir."
+    ]
+  },
+  "analysis_plan": {
+    "veri kümeleri": "Ön kayıtta listelenen 7 birincil aday; kopyalar çıkarıldıktan sonra ≥ 5000 satır, en küçük sınıf ≥ 50, ana 19 / bağımsız 15 / OpenML kaynaklarıyla aynı aileden olmayan ve satır örtüşmesi ≤ %20. Uygun birincil aday 6'dan azsa yedekler sırasıyla eklenir.",
+    "hazırlık": "hazirla_buyuk_veri.py içindeki önceden yazılmış dönüşümler. Hedef eksikleri ve kopya satırlar çıkarılır. 30000 satırdan büyük veri kümelerinden hedefe göre tabakalı 30000 satırlık sabit bir örneklem (tohum 2026) alınır.",
+    "protokol": "benchmark.run: 3 tohum (0, 1, 2), %80/%20 dış bölme, 5 × 1 tabakalı CV, 12 model, Scout %15–%30. Seçim kuralı ana deneyle aynıdır.",
+    "koşullar": "Tam tarama (12, %100), Scout %15/%20/%25/%30 (12), el ile portföy %25 ve %100 (4).",
+    "metrikler": "Birincil: weighted F1 (seçim ve değerlendirme). İkincil: macro F1. Betimsel: dengeli doğruluk.",
+    "kayıp": "Tam taramanın seçtiği modelin dış test skoru − koşulun seçtiğininki.",
+    "maliyet": "Seçim aşaması CPU (iç CV + ilk 2 modelin final eğitimi), duvar süresi ve bellek tepesi.",
+    "istatistik": "Birim veri kümesidir (tohumlar önce ortalanır). δ = 0.01. Bootstrap 10.000 tekrar (tohum 2026). Birincil aile (H19–H21) ve ikincil aile (H22–H23) ayrı ayrı Holm ile düzeltilir.",
+    "betimsel": "Diğer Scout oranları, el ile portföy %100, dengeli doğruluk, CPU/duvar hızlanması, bellek, Hit@2, veri kümesi bazında tablolar.",
+    "raporlama": "Sonuçlar desteklensin ya da desteklenmesin bu plana göre raporlanır. Her sapma gerekçesiyle belirtilir."
+  },
+  "candidates": [
+    {
+      "ad": "diabetes130",
+      "rol": "birincil",
+      "kaynak": "UCI 296",
+      "gorev": "Diyabetli hastalarda 30 gün içinde yeniden yatış (hastanın ilk yatışı)"
+    },
+    {
+      "ad": "cdc_diabetes",
+      "rol": "birincil",
+      "kaynak": "UCI 891",
+      "gorev": "BRFSS 2014 anketinde diyabet/prediyabet"
+    },
+    {
+      "ad": "support2",
+      "rol": "birincil",
+      "kaynak": "UCI 880",
+      "gorev": "Ciddi hastalıkla yatan erişkinlerde hastane içi ölüm"
+    },
+    {
+      "ad": "physionet2012",
+      "rol": "birincil",
+      "kaynak": "PhysioNet challenge-2012",
+      "gorev": "Yoğun bakımda hastane içi ölüm (ilk 48 saatin özetleri)"
+    },
+    {
+      "ad": "covid_mexico",
+      "rol": "birincil",
+      "kaynak": "Kaggle meirnizri/covid19-dataset (Meksika Sağlık Bakanlığı açık verisi)",
+      "gorev": "COVID-19 hastalarında ölüm"
+    },
+    {
+      "ad": "einstein_covid",
+      "rol": "birincil",
+      "kaynak": "Kaggle einsteindata4u/covid19 (Hospital Israelita Albert Einstein)",
+      "gorev": "Acil serviste SARS-CoV-2 pozitifliği"
+    },
+    {
+      "ad": "wids2020",
+      "rol": "birincil",
+      "kaynak": "PhysioNet widsdatathon2020 (veri kullanım sözleşmesi)",
+      "gorev": "Yoğun bakımda hastane içi ölüm (GOSSIS)"
+    },
+    {
+      "ad": "thyroid_ann",
+      "rol": "yedek-1",
+      "kaynak": "UCI 102",
+      "gorev": "Tiroit işlev bozukluğu"
+    },
+    {
+      "ad": "sepsis_survival",
+      "rol": "yedek-2",
+      "kaynak": "UCI 827",
+      "gorev": "Sepsis yatışlarında sağkalım"
+    }
+  ],
+  "constants": {
+    "delta": 0.01,
+    "alpha": 0.05,
+    "speedup": 2.0,
+    "min_rows": 5000,
+    "min_class": 50,
+    "min_datasets": 6,
+    "max_rows": 30000,
+    "cap_seed": 2026
+  },
+  "code_sha256": {
+    "benchmark/confirm.py": "262749dfe65198a769354f69580c6fe1c02f9990bedce5bff6688f6a352508df",
+    "benchmark/meta_eval.py": "c7112c0b5c6ae1907fed79a87ec866a09b1158a7d24865ab64b4e6b19a5266c0",
+    "benchmark/portfolio.py": "53671cab77776917a4037d915c68d210efe219a8c25d85a4aaadfa299a16adbe",
+    "benchmark/analyze.py": "c03abc3d85829e9aab9498df47e3be7626addb44d566f5147fb5f7973bc5980a",
+    "benchmark/tables.py": "83b3ec21a932cb766e2d20abd118cdd62de190c40f50445770b72267491b2d81",
+    "benchmark/run.py": "39050973e2d8d71396469ff2b4a001c67343d52d8bdef4504e0194ae6a67ca77",
+    "eautomllite/meta.py": "be135c21fb70c54b8979a39876a6795fb0d7bead6176da98e3a674a080d70efe",
+    "eautomllite/data.py": "61114fac68d4e53cd92c99c1daca53cc51647391db59bae8142e417bcd8c7c82",
+    "eautomllite/evaluation.py": "fb6c08257fed71c51c35006a76da2547744b242f252eed6a44a73bdd226de9bf",
+    "eautomllite/models.py": "14e1600402942fd709c1838e99e65fde4389c424a7180802e14f9468a115dc78",
+    "eautomllite/preprocessing.py": "ccaf03c95e8062cffc9105569a38186dc6b294ebc14df9b3fdf0a02a07cfe316",
+    "eautomllite/config.py": "d8a550a0407ca6e272b7ad6599411ab1576d43b1e94517868675f284b2f16c5d",
+    "benchmark/buyuk_veri.py": "9c605b07cf5cb2ab2bde12cd9e9d2edf0fff5ea06c19926fd1845663cafe2a4d",
+    "hazirla_buyuk_veri.py": "fee2201fcd0f81cc1f1b4e689c9eec2f6f11b00a97e40468455fe5580c42cf10"
+  },
+  "python": "3.12.6"
+}

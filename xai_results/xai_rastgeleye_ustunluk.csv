@@ -1,0 +1,5 @@
+model,K,n_veri,ort_fark_macro,kazanma,p
+RandomForest,K=5,18,0.0345,0.7778,0.0012
+RandomForest,K=%50,19,0.026,0.8421,0.0006
+LogisticRegression,K=5,18,0.0422,0.8333,0.001
+LogisticRegression,K=%50,19,0.0323,0.9474,0.0
