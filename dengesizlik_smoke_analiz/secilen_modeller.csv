@@ -1,0 +1,5 @@
+variant,ExtraTrees,KNN,SVM
+Mevcut,0,0,1
+Ağırlık,0,1,0
+Eşik,1,0,0
+Ağırlık + eşik,1,0,0

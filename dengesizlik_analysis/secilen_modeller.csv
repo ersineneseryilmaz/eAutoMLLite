@@ -1,0 +1,5 @@
+variant,AdaBoost,DecisionTree,ExtraTrees,GaussianNB,GradientBoosting,LightGBM,LogisticRegression,MLP,SVM,XGBoost
+Mevcut,0,5,0,3,0,6,9,5,7,1
+Ağırlık,0,0,0,0,0,23,3,1,0,9
+Eşik,1,0,4,0,6,19,4,0,0,2
+Ağırlık + eşik,3,0,4,0,3,20,6,0,0,0
