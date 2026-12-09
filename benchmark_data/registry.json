@@ -1,0 +1,104 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "target": "diagnosis",
+      "family": "breast_cancer",
+      "grouped": false
+    },
+    "cardiovascular": {
+      "target": "target",
+      "family": "cardiovascular_india",
+      "grouped": false
+    },
+    "fetal_iugr": {
+      "target": "Clinical Diagnosis",
+      "family": "fetal_iugr",
+      "grouped": false
+    },
+    "ilpd": {
+      "target": "selector",
+      "family": "ilpd",
+      "grouped": false
+    },
+    "student_depression": {
+      "target": "Do you have Depression?",
+      "family": "student_mental",
+      "grouped": false
+    },
+    "thyroid_recurrence": {
+      "target": "Recurred",
+      "family": "thyroid_diff",
+      "grouped": false
+    },
+    "diabetes": {
+      "target": "Outcome",
+      "family": "pima",
+      "grouped": false
+    },
+    "heart_cleveland": {
+      "target": "target",
+      "family": "uci_heart",
+      "grouped": false
+    },
+    "heart_failure": {
+      "target": "DEATH_EVENT",
+      "family": "heart_failure",
+      "grouped": false
+    },
+    "heart_statlog_combined": {
+      "target": "target",
+      "family": "uci_heart",
+      "grouped": false
+    },
+    "hepatitis": {
+      "target": "class",
+      "family": "hepatitis",
+      "grouped": false
+    },
+    "kidney": {
+      "target": "classification",
+      "family": "ckd",
+      "grouped": false
+    },
+    "lung_result": {
+      "target": "Result",
+      "family": "lung_synthetic",
+      "grouped": false
+    },
+    "lung_level": {
+      "target": "Level",
+      "family": "lung_synthetic",
+      "grouped": false
+    },
+    "mammographic": {
+      "target": "Severity",
+      "family": "mammographic",
+      "grouped": false
+    },
+    "parkinsons": {
+      "target": "status",
+      "family": "parkinsons",
+      "grouped": true
+    },
+    "sleep_disorder": {
+      "target": "Sleep Disorder",
+      "family": "sleep_health",
+      "grouped": false
+    },
+    "dermatology": {
+      "target": "class",
+      "family": "dermatology",
+      "grouped": false
+    },
+    "fetal_health": {
+      "target": "fetal_health",
+      "family": "ctg",
+      "grouped": false
+    }
+  },
+  "excluded": {
+    "mental-illnesses-prevalence.csv": "Ülke-yıl düzeyinde yaygınlık oranları (sürekli değerler); sınıflandırma hedefi yok, bu deneye uygun değil."
+  },
+  "dedup_policy": "registry",
+  "keep_leaky": false
+}

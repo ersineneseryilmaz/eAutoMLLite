@@ -1,0 +1,127 @@
+metric,condition,dataset,score,cpu,wall,memory,hit2
+balanced_accuracy,El ile %100 (4),cdc_diabetes,0.7359,114.7135,26.1777,259.4948,1.0
+balanced_accuracy,El ile %100 (4),covid_mexico,0.7558,106.9375,23.7663,310.4779,0.0
+balanced_accuracy,El ile %100 (4),diabetes130,0.5719,361.7604,118.2465,277.25,1.0
+balanced_accuracy,El ile %100 (4),physionet2012,0.7724,287.8854,140.8146,147.2292,1.0
+balanced_accuracy,El ile %100 (4),support2,0.8238,63.3073,25.9137,75.9505,1.0
+balanced_accuracy,El ile %100 (4),wids2020,0.7856,764.3906,300.8486,283.4714,1.0
+balanced_accuracy,El ile %25 (4),cdc_diabetes,0.7359,31.1771,12.6118,123.0755,1.0
+balanced_accuracy,El ile %25 (4),covid_mexico,0.7558,29.0156,11.428,120.2174,0.0
+balanced_accuracy,El ile %25 (4),diabetes130,0.5719,98.2031,48.0374,75.6367,1.0
+balanced_accuracy,El ile %25 (4),physionet2012,0.7724,98.6458,66.6115,99.1615,1.0
+balanced_accuracy,El ile %25 (4),support2,0.8238,21.0,14.0369,11.7487,1.0
+balanced_accuracy,El ile %25 (4),wids2020,0.7856,214.0625,121.8052,191.4544,1.0
+balanced_accuracy,Scout %15 (12),cdc_diabetes,0.7359,234.0312,184.6478,183.457,1.0
+balanced_accuracy,Scout %15 (12),covid_mexico,0.7575,206.0469,162.6972,186.6849,1.0
+balanced_accuracy,Scout %15 (12),diabetes130,0.5719,827.5677,672.7459,196.4583,1.0
+balanced_accuracy,Scout %15 (12),physionet2012,0.7724,169.0208,128.3276,176.3099,1.0
+balanced_accuracy,Scout %15 (12),support2,0.8238,48.8438,37.0652,103.5495,1.0
+balanced_accuracy,Scout %15 (12),wids2020,0.7856,217.9115,147.036,191.4544,1.0
+balanced_accuracy,Scout %20 (12),cdc_diabetes,0.7359,263.026,208.2353,183.457,1.0
+balanced_accuracy,Scout %20 (12),covid_mexico,0.7558,230.6875,183.1782,195.0143,1.0
+balanced_accuracy,Scout %20 (12),diabetes130,0.5719,905.7969,729.7989,196.4583,1.0
+balanced_accuracy,Scout %20 (12),physionet2012,0.7724,196.125,144.3537,176.3099,1.0
+balanced_accuracy,Scout %20 (12),support2,0.8238,56.6458,42.8515,103.5495,1.0
+balanced_accuracy,Scout %20 (12),wids2020,0.7856,497.4635,348.5706,218.9362,1.0
+balanced_accuracy,Scout %25 (12),cdc_diabetes,0.7359,293.401,233.0239,183.457,1.0
+balanced_accuracy,Scout %25 (12),covid_mexico,0.7586,259.6146,206.6329,193.3229,1.0
+balanced_accuracy,Scout %25 (12),diabetes130,0.5719,989.8229,791.1012,196.4583,1.0
+balanced_accuracy,Scout %25 (12),physionet2012,0.7724,226.099,163.8799,176.3099,1.0
+balanced_accuracy,Scout %25 (12),support2,0.8238,67.8385,51.7397,103.5495,1.0
+balanced_accuracy,Scout %25 (12),wids2020,0.7856,358.9896,236.8591,169.2461,1.0
+balanced_accuracy,Scout %30 (12),cdc_diabetes,0.7359,328.7031,261.9018,183.457,1.0
+balanced_accuracy,Scout %30 (12),covid_mexico,0.7586,290.6354,233.2676,192.5807,1.0
+balanced_accuracy,Scout %30 (12),diabetes130,0.5719,1082.8177,861.1841,196.4583,1.0
+balanced_accuracy,Scout %30 (12),physionet2012,0.7724,256.4531,182.0702,176.3099,1.0
+balanced_accuracy,Scout %30 (12),support2,0.8238,75.3021,56.3115,103.5495,1.0
+balanced_accuracy,Scout %30 (12),wids2020,0.7856,467.2135,312.9878,169.2461,1.0
+balanced_accuracy,Tam tarama (12),cdc_diabetes,0.7359,865.4583,729.7281,263.4062,1.0
+balanced_accuracy,Tam tarama (12),covid_mexico,0.7633,746.5625,622.374,310.4779,1.0
+balanced_accuracy,Tam tarama (12),diabetes130,0.5719,3236.3646,2744.9585,282.043,1.0
+balanced_accuracy,Tam tarama (12),physionet2012,0.7724,679.276,477.8125,187.3815,1.0
+balanced_accuracy,Tam tarama (12),support2,0.8238,207.1094,152.9751,103.5495,1.0
+balanced_accuracy,Tam tarama (12),wids2020,0.7856,2414.5938,1876.6092,326.0703,1.0
+f1_macro,El ile %100 (4),cdc_diabetes,0.6318,114.7135,26.1777,259.4948,0.0
+f1_macro,El ile %100 (4),covid_mexico,0.6855,106.9375,23.7663,310.4779,1.0
+f1_macro,El ile %100 (4),diabetes130,0.4743,372.5312,109.6352,277.25,0.0
+f1_macro,El ile %100 (4),physionet2012,0.6835,287.8854,140.8146,147.2292,0.0
+f1_macro,El ile %100 (4),support2,0.7942,63.3073,25.9137,75.9505,1.0
+f1_macro,El ile %100 (4),wids2020,0.6966,764.3906,300.8486,283.4714,0.0
+f1_macro,El ile %25 (4),cdc_diabetes,0.6318,31.1771,12.6118,123.0755,0.0
+f1_macro,El ile %25 (4),covid_mexico,0.6855,29.0156,11.428,120.2174,1.0
+f1_macro,El ile %25 (4),diabetes130,0.4755,128.9219,46.864,261.737,0.0
+f1_macro,El ile %25 (4),physionet2012,0.6835,98.6458,66.6115,99.1615,0.0
+f1_macro,El ile %25 (4),support2,0.8059,22.7604,14.2345,11.7487,0.6667
+f1_macro,El ile %25 (4),wids2020,0.6966,214.0625,121.8052,191.4544,0.0
+f1_macro,Scout %15 (12),cdc_diabetes,0.6311,234.026,184.6403,183.457,0.6667
+f1_macro,Scout %15 (12),covid_mexico,0.6855,110.0052,88.9731,108.4023,1.0
+f1_macro,Scout %15 (12),diabetes130,0.5211,272.0052,198.289,61.2279,1.0
+f1_macro,Scout %15 (12),physionet2012,0.6889,180.6146,139.5918,176.3099,1.0
+f1_macro,Scout %15 (12),support2,0.7928,46.0417,35.4887,70.9323,0.3333
+f1_macro,Scout %15 (12),wids2020,0.6984,239.2552,178.6023,197.9232,0.6667
+f1_macro,Scout %20 (12),cdc_diabetes,0.6348,263.0104,208.2225,183.457,1.0
+f1_macro,Scout %20 (12),covid_mexico,0.6855,87.8906,72.783,99.819,1.0
+f1_macro,Scout %20 (12),diabetes130,0.5211,350.2344,255.342,66.3802,1.0
+f1_macro,Scout %20 (12),physionet2012,0.7046,211.776,156.7834,176.3099,1.0
+f1_macro,Scout %20 (12),support2,0.7996,43.4375,32.947,10.6081,0.6667
+f1_macro,Scout %20 (12),wids2020,0.701,314.2708,229.024,197.5977,0.6667
+f1_macro,Scout %25 (12),cdc_diabetes,0.6329,180.026,145.7894,127.9987,1.0
+f1_macro,Scout %25 (12),covid_mexico,0.6855,116.474,96.1374,120.2174,1.0
+f1_macro,Scout %25 (12),diabetes130,0.5205,619.4375,476.5966,129.1107,1.0
+f1_macro,Scout %25 (12),physionet2012,0.7029,226.0,164.4375,176.3099,1.0
+f1_macro,Scout %25 (12),support2,0.7991,62.6406,47.3769,38.8451,0.3333
+f1_macro,Scout %25 (12),wids2020,0.6985,400.2292,282.0585,191.4544,0.6667
+f1_macro,Scout %30 (12),cdc_diabetes,0.6329,215.3281,174.6673,142.8477,1.0
+f1_macro,Scout %30 (12),covid_mexico,0.6855,147.3802,122.7035,124.5794,1.0
+f1_macro,Scout %30 (12),diabetes130,0.5211,527.2552,386.7273,137.957,1.0
+f1_macro,Scout %30 (12),physionet2012,0.7046,268.0469,193.3344,176.3099,1.0
+f1_macro,Scout %30 (12),support2,0.7927,67.8021,50.9613,52.9896,0.6667
+f1_macro,Scout %30 (12),wids2020,0.7059,477.8229,332.5665,204.0664,1.0
+f1_macro,Tam tarama (12),cdc_diabetes,0.6329,695.9427,599.3809,262.9115,1.0
+f1_macro,Tam tarama (12),covid_mexico,0.6855,603.5729,511.968,310.4779,1.0
+f1_macro,Tam tarama (12),diabetes130,0.5166,2680.8021,2270.5016,282.043,1.0
+f1_macro,Tam tarama (12),physionet2012,0.7046,680.1927,479.6402,187.3815,1.0
+f1_macro,Tam tarama (12),support2,0.7942,193.5365,142.9425,75.9505,1.0
+f1_macro,Tam tarama (12),wids2020,0.7059,2423.8906,1894.8246,326.0703,1.0
+f1_weighted,El ile %100 (4),cdc_diabetes,0.816,124.4479,27.175,259.4948,0.0
+f1_weighted,El ile %100 (4),covid_mexico,0.7896,116.375,24.7254,310.4779,0.0
+f1_weighted,El ile %100 (4),diabetes130,0.8676,413.9792,112.2547,388.6016,0.0
+f1_weighted,El ile %100 (4),physionet2012,0.8628,292.7552,141.1368,155.8984,0.0
+f1_weighted,El ile %100 (4),support2,0.8515,68.7656,26.594,75.9505,0.0
+f1_weighted,El ile %100 (4),wids2020,0.9165,830.5208,305.895,283.4714,0.0
+f1_weighted,El ile %25 (4),cdc_diabetes,0.816,48.2448,14.1218,380.6667,0.0
+f1_weighted,El ile %25 (4),covid_mexico,0.7896,38.4531,12.3871,196.6484,0.0
+f1_weighted,El ile %25 (4),diabetes130,0.8676,150.4219,42.0455,388.6016,0.0
+f1_weighted,El ile %25 (4),physionet2012,0.8628,108.7344,67.3289,125.9453,0.0
+f1_weighted,El ile %25 (4),support2,0.8512,25.125,14.5151,32.1224,0.0
+f1_weighted,El ile %25 (4),wids2020,0.9165,280.1927,126.8516,228.2565,0.0
+f1_weighted,Scout %15 (12),cdc_diabetes,0.8157,67.1927,56.2824,46.6719,0.6667
+f1_weighted,Scout %15 (12),covid_mexico,0.7918,65.0417,54.1441,53.9206,0.6667
+f1_weighted,Scout %15 (12),diabetes130,0.8691,185.9844,125.8388,76.2083,1.0
+f1_weighted,Scout %15 (12),physionet2012,0.8629,117.3802,89.3914,101.4766,0.6667
+f1_weighted,Scout %15 (12),support2,0.8496,37.3229,28.6087,12.3529,0.3333
+f1_weighted,Scout %15 (12),wids2020,0.9179,211.1406,149.1938,182.1328,1.0
+f1_weighted,Scout %20 (12),cdc_diabetes,0.8164,95.0208,78.4568,64.3372,1.0
+f1_weighted,Scout %20 (12),covid_mexico,0.7939,89.3333,74.1331,99.819,1.0
+f1_weighted,Scout %20 (12),diabetes130,0.8691,264.2135,182.8918,76.6654,1.0
+f1_weighted,Scout %20 (12),physionet2012,0.8549,158.1458,117.0029,99.1615,0.3333
+f1_weighted,Scout %20 (12),support2,0.8485,45.4115,34.9048,10.6081,0.6667
+f1_weighted,Scout %20 (12),wids2020,0.9179,287.5885,201.1567,204.0664,1.0
+f1_weighted,Scout %25 (12),cdc_diabetes,0.8164,125.3958,103.2454,123.0755,1.0
+f1_weighted,Scout %25 (12),covid_mexico,0.79,118.5,97.8577,120.2174,0.6667
+f1_weighted,Scout %25 (12),diabetes130,0.8691,348.2396,244.1941,94.2357,1.0
+f1_weighted,Scout %25 (12),physionet2012,0.8654,162.25,112.9493,92.7526,1.0
+f1_weighted,Scout %25 (12),support2,0.8477,58.0,43.8625,12.1159,0.6667
+f1_weighted,Scout %25 (12),wids2020,0.9179,369.599,256.4378,204.0664,1.0
+f1_weighted,Scout %30 (12),cdc_diabetes,0.8164,160.6979,132.1232,140.7643,1.0
+f1_weighted,Scout %30 (12),covid_mexico,0.7865,149.8646,125.0021,124.5794,0.6667
+f1_weighted,Scout %30 (12),diabetes130,0.8691,441.2344,314.277,137.957,1.0
+f1_weighted,Scout %30 (12),physionet2012,0.8661,198.0833,137.5125,92.7526,1.0
+f1_weighted,Scout %30 (12),support2,0.8446,62.8854,46.9257,28.5898,0.3333
+f1_weighted,Scout %30 (12),wids2020,0.9179,464.3333,317.871,188.276,1.0
+f1_weighted,Tam tarama (12),cdc_diabetes,0.8164,697.4531,599.9496,262.9115,1.0
+f1_weighted,Tam tarama (12),covid_mexico,0.7939,605.1042,513.2842,310.4779,1.0
+f1_weighted,Tam tarama (12),diabetes130,0.8691,2601.7812,2198.5002,282.043,1.0
+f1_weighted,Tam tarama (12),physionet2012,0.8654,621.099,433.4785,176.207,1.0
+f1_weighted,Tam tarama (12),support2,0.8475,196.3906,144.2127,75.9505,1.0
+f1_weighted,Tam tarama (12),wids2020,0.9179,2411.7135,1881.4924,326.0703,1.0
