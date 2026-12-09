@@ -1,0 +1,73 @@
+task_id,name,status,rows,features,classes,seconds,reason
+3,kr-vs-kp,hazır,3000.0,36.0,2.0,0.1,
+6,letter,hazır,3000.0,16.0,26.0,0.1,
+11,balance-scale,hazır,625.0,4.0,3.0,0.0,
+12,mfeat-factors,atlandı,,,,,öznitelik sayısı 216 > 100
+14,mfeat-fourier,hazır,2000.0,76.0,10.0,0.2,
+15,breast-w,dışlandı,,,,,klinik hedeflerle olası örtüşme ('breast')
+16,mfeat-karhunen,hazır,2000.0,64.0,10.0,3.7,
+18,mfeat-morphological,hazır,2000.0,6.0,10.0,3.5,
+22,mfeat-zernike,hazır,2000.0,47.0,10.0,4.5,
+23,cmc,hazır,1473.0,9.0,3.0,3.2,
+28,optdigits,hazır,3000.0,64.0,10.0,3.2,
+29,credit-approval,hazır,690.0,15.0,2.0,2.3,
+31,credit-g,hazır,1000.0,20.0,2.0,2.3,
+32,pendigits,hazır,3000.0,16.0,10.0,2.4,
+37,diabetes,dışlandı,,,,,klinik hedeflerle olası örtüşme ('diabet')
+43,spambase,hazır,3000.0,57.0,2.0,2.6,
+45,splice,hazır,3000.0,60.0,3.0,2.6,
+49,tic-tac-toe,hazır,958.0,9.0,2.0,2.1,
+53,vehicle,hazır,846.0,18.0,4.0,2.3,
+219,electricity,hazır,3000.0,8.0,2.0,2.6,
+2074,satimage,hazır,3000.0,36.0,6.0,2.4,
+2079,eucalyptus,hazır,736.0,19.0,5.0,2.2,
+3021,sick,hazır,3000.0,29.0,2.0,5.2,
+3022,vowel,hazır,990.0,12.0,11.0,2.7,
+3481,isolet,atlandı,,,,,öznitelik sayısı 617 > 100
+3549,analcatdata_authorship,hazır,841.0,70.0,4.0,3.0,
+3560,analcatdata_dmft,hazır,797.0,4.0,6.0,2.6,
+3573,mnist_784,atlandı,,,,,öznitelik sayısı 784 > 100
+3902,pc4,hazır,1458.0,37.0,2.0,2.3,
+3903,pc3,hazır,1563.0,37.0,2.0,2.3,
+3904,jm1,hazır,3000.0,21.0,2.0,2.8,
+3913,kc2,hazır,522.0,21.0,2.0,2.2,
+3917,kc1,hazır,2109.0,21.0,2.0,2.5,
+3918,pc1,hazır,1109.0,21.0,2.0,2.5,
+7592,adult,hazır,3000.0,14.0,2.0,2.9,
+9910,Bioresponse,atlandı,,,,,öznitelik sayısı 1776 > 100
+9946,wdbc,dışlandı,,,,,klinik hedeflerle olası örtüşme ('wdbc')
+9952,phoneme,hazır,3000.0,5.0,2.0,2.7,
+9957,qsar-biodeg,hazır,1055.0,41.0,2.0,3.8,
+9960,wall-robot-navigation,hazır,3000.0,24.0,4.0,2.5,
+9964,semeion,atlandı,,,,,öznitelik sayısı 256 > 100
+9971,ilpd,dışlandı,,,,,klinik hedeflerle olası örtüşme ('ilpd')
+9976,madelon,atlandı,,,,,öznitelik sayısı 500 > 100
+9977,nomao,atlandı,,,,,öznitelik sayısı 118 > 100
+9978,ozone-level-8hr,hazır,2534.0,72.0,2.0,2.4,
+9981,cnae-9,atlandı,,,,,öznitelik sayısı 856 > 100
+9985,first-order-theorem-proving,hazır,3000.0,51.0,6.0,2.9,
+10093,banknote-authentication,hazır,1372.0,4.0,2.0,2.3,
+10101,blood-transfusion-service-center,hazır,748.0,4.0,2.0,2.9,
+14952,PhishingWebsites,hazır,3000.0,30.0,2.0,2.5,
+14954,cylinder-bands,hazır,540.0,37.0,2.0,2.4,
+14965,bank-marketing,hazır,3000.0,16.0,2.0,2.6,
+14969,GesturePhaseSegmentationProcessed,hazır,3000.0,32.0,5.0,3.4,
+14970,har,atlandı,,,,,öznitelik sayısı 561 > 100
+125920,dresses-sales,hazır,500.0,12.0,2.0,2.1,
+125922,texture,hazır,3000.0,40.0,11.0,2.6,
+146195,connect-4,hazır,3000.0,42.0,3.0,2.8,
+146800,MiceProtein,hazır,1080.0,77.0,8.0,2.9,
+146817,steel-plates-fault,hazır,1941.0,27.0,7.0,2.4,
+146819,climate-model-simulation-crashes,hazır,540.0,18.0,2.0,2.3,
+146820,wilt,hazır,3000.0,5.0,2.0,2.4,
+146821,car,hazır,1728.0,6.0,4.0,2.0,
+146822,segment,hazır,2310.0,16.0,7.0,2.3,
+146824,mfeat-pixel,atlandı,,,,,öznitelik sayısı 240 > 100
+146825,Fashion-MNIST,atlandı,,,,,öznitelik sayısı 784 > 100
+167119,jungle_chess_2pcs_raw_endgame_complete,hazır,3000.0,6.0,3.0,2.4,
+167120,numerai28.6,hazır,3000.0,21.0,2.0,3.0,
+167121,Devnagari-Script,atlandı,,,,,öznitelik sayısı 1024 > 100
+167124,CIFAR_10,atlandı,,,,,öznitelik sayısı 3072 > 100
+167125,Internet-Advertisements,atlandı,,,,,öznitelik sayısı 1558 > 100
+167140,dna,atlandı,,,,,öznitelik sayısı 180 > 100
+167141,churn,hazır,3000.0,20.0,2.0,2.5,
