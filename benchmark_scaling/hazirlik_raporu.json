@@ -1,0 +1,23 @@
+{
+  "raw_rows": 70000,
+  "ap_hi_aralik_disi": 228,
+  "ap_lo_aralik_disi": 1006,
+  "height_aralik_disi": 53,
+  "weight_aralik_disi": 7,
+  "ap_lo_gt_ap_hi": 101,
+  "kopya_satir": 24,
+  "rows": 69976,
+  "class_counts": {
+    "0": 35004,
+    "1": 34972
+  },
+  "rules": {
+    "age": "gün/365.25",
+    "ap_hi": "[60, 250] dışı → eksik",
+    "ap_lo": "[30, 200] dışı → eksik",
+    "height": "[120, 220] dışı → eksik",
+    "weight": "[30, 250] dışı → eksik",
+    "ap_lo > ap_hi": "iki değer de eksik",
+    "kopyalar": "çıkarıldı"
+  }
+}
