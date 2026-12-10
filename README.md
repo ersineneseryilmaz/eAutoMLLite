@@ -90,7 +90,7 @@ anonim veriler TTL ile temizleniyor; tüm yollar `BASE_DIR` altında; HF'de `0.0
 sklearn sarmalayıcıları; HPO uzayları tek tanımdan; klasik meta-sınıflandırıcı/regresör, kalite skoru, CSV
 meta tabloları, Lite Nested CV ve kullanılmayan fonksiyonlar kaldırıldı.
 
-## TİK4 sonrası eklemeler (Kasım 2026)
+## (Kasım 2026)
 
 **Klinik ölçütler:** Final eğitim sekmesi seçilen model için duyarlılık, özgüllük, kesinlik (PPV), NPV, PR-AUC,
 Brier skoru, kalibrasyon eğimi ve büyük ölçekte kalibrasyon farkını açıklamalı bir tabloyla raporlar. Pozitif sınıf
