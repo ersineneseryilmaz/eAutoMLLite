@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "eAutoMLLite: a lightweight, cost-aware AutoML system for clinical tabular classification"
+version: "v1.0-peerj"
+abstract: >-
+  eAutoMLLite (easy Automated Machine Learning Lite) is an open-source,
+  web-based AutoML system for clinical tabular classification. Its Scout stage
+  screens a short candidate portfolio with fixed hyperparameters on full or
+  subsampled training data, prefers lower-cost models among near-tied
+  candidates, and applies optional tuning only to the shortlisted finalists.
+  This release contains the application source code, benchmark scripts,
+  frozen configurations and results reported in the accompanying
+  PeerJ Computer Science submission.
+authors:
+  - family-names: "Eryılmaz"
+    given-names: "Ersin Enes"
+    email: "enes.eryilmaz@bil.omu.edu.tr"
+    orcid: "https://orcid.org/0000-0003-1163-970X"
+    affiliation: "Department of Computer Engineering, Ondokuz Mayıs University, Samsun, Türkiye"
+  - family-names: "Kılıç"
+    given-names: "Erdal"
+    orcid: "https://orcid.org/0000-0003-1585-0991"
+    affiliation: "Department of Computer Engineering, Ondokuz Mayıs University, Samsun, Türkiye"
+repository-code: "https://github.com/ersineneseryilmaz/eAutoMLLite"
+license: Apache-2.0
+keywords:
+  - automated machine learning
+  - AutoML
+  - resource-aware model selection
+  - clinical classification
+  - tabular data
+  - non-inferiority
+  - reproducible benchmarking
