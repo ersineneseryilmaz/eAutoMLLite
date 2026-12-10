@@ -6,7 +6,7 @@ app_file: app.py
 pinned: false
 ---
 
-# eAutoMLLite 2.0
+# eAutoMLLite 1.0
 
 Sızıntıya dayanıklı, meta-öğrenme destekli tablo verisi AutoML platformu (Gradio).
 
