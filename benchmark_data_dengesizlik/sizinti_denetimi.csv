@@ -1,7 +1,0 @@
-dataset,columns,top3,durum
-nhamcs_acil,49,"TEMPF (0.50), VMONTH (0.50), VDAYR (0.50)",Temiz
-dogum_erken,37,"DPLURAL (0.59), MAGER (0.50), MBSTATE_REC (0.50)",Temiz
-nhis_kah,24,"AGEP_A (0.50), SEX_A (0.50), HISPALLP_A (0.50)",Temiz
-nsduh_depresyon,30,"CATAG6 (0.50), IRSEX (0.50), NEWRACE2 (0.50)",Temiz
-meps_yatis,28,"AGE22X (0.50), SEX (0.50), RACETHX (0.50)",Temiz
-vitaldb_yb,53,"intraop_ca (0.62), ameliyat_dk (0.61), intraop_rbc (0.59)",Temiz
