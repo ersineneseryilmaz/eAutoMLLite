@@ -8,7 +8,7 @@ pinned: false
 
 # eAutoMLLite 1.0
 
-Sızıntıya dayanıklı, meta-öğrenme destekli tablo verisi AutoML platformu (Gradio).
+Sızıntıya dayanıklı, alt örneklemli, meta-öğrenme destekli tablo verisi AutoML platformu.
 
 ## Dizin yapısı
 
